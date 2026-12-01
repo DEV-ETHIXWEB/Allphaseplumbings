@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "water-heater-maintenance-checklist-seattle",
+    title: "Water Heater Maintenance Checklist: What Seattle Skips",
+    excerpt:
+      "A real maintenance checklist covers more than an annual flush. What most Seattle homeowners skip, and what skipping it actually costs…",
+    date: "December 1, 2026",
+    comments: "No Comments",
+    img: "/images/blog/water-heater-maintenance-checklist-seattle/water-heater-maintenance-cover.webp",
+    thumb: "/images/blog/water-heater-maintenance-checklist-seattle/water-heater-maintenance-thumb.webp",
+    imgAlt: "Cutaway water heater tank showing the anode rod and sediment layer over the Seattle skyline",
+    services: [
+      "/services/water-heaters",
+      "/services/plumbing/hot-water-system-repair",
+      "/services/plumbing/tankless-water-heaters",
+    ],
+  },
+  {
     slug: "signs-hidden-water-leak",
     title: "9 Signs of a Hidden Water Leak in Your Home",
     excerpt:
