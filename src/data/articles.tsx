@@ -1798,6 +1798,208 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const WHM_IMG_DIR = "/images/blog/water-heater-maintenance-checklist-seattle";
+
+STATIC_ARTICLES.push({
+  slug: "water-heater-maintenance-checklist-seattle",
+  title: "Water Heater Maintenance Checklist: What Seattle Skips",
+  description:
+    "A real water heater maintenance checklist covers more than an annual flush. Here is what most Seattle homeowners skip, and what skipping it actually costs.",
+  date: "December 1, 2026",
+  category: "Water Heaters",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${WHM_IMG_DIR}/water-heater-maintenance-cover.webp`,
+  imageAlt:
+    "Water heater maintenance checklist for Seattle homes: a cutaway tank showing the anode rod and the sediment layer at the bottom",
+  ogImage: `${WHM_IMG_DIR}/water-heater-maintenance-og.jpg`,
+  body: (
+    <>
+      <p>
+        Most water heaters do not fail from old age. They fail from sediment and a corroded rod
+        that nobody checked for years, and old age just happens to be when that catches up.
+      </p>
+      <p>
+        Here is what a real water heater maintenance checklist actually covers, which parts of it
+        matter most for a Seattle household, and what skipping it tends to cost instead.
+      </p>
+
+      <h2>What Maintenance Actually Protects</h2>
+      <p>
+        A water heater has two real points of failure inside the tank, and maintenance exists
+        because of both. The first is sediment. Minerals in the water settle at the bottom of the
+        tank over time, and that layer sits between the heating element and the water it is
+        supposed to heat. The unit works harder to do the same job, and the popping or rumbling
+        sound homeowners notice later is that sediment layer hardening and trapping steam
+        underneath it.
+      </p>
+      <p>
+        The second is the anode rod. It is a rod of reactive metal bolted into the top of the
+        tank, and its entire job is to corrode first so the steel tank does not. Once the rod is
+        used up, the tank itself starts rusting from the inside, and that kind of damage does not
+        come back with a flush.
+      </p>
+      <ArticleFigure
+        src={`${WHM_IMG_DIR}/sediment-and-anode-rod.webp`}
+        alt="The two things that wear out inside a water heater tank: sediment settling at the bottom and the anode rod corroding down to bare wire"
+        width={1456}
+        height={819}
+        caption="Sediment and the anode rod wear out quietly. Neither shows on the outside while it is still small."
+      />
+      <p>
+        Neither problem shows up on the outside while it is still small. A tank can be quietly
+        losing its anode rod for years before anyone notices anything, which is exactly why this is
+        a maintenance checklist and not just a list of symptoms to watch for.
+      </p>
+
+      <h2>The Water Heater Maintenance Checklist That Actually Matters</h2>
+      <p>
+        Seattle's own municipal supply tests naturally soft, around 1.2 to 1.5 grains per gallon in{" "}
+        <a href="https://www.seattle.gov/documents/Departments/SPU/Services/Water/Analyses/SPU_Quarterly-Surface-Water-Analysis_02-24-2026.pdf" rel="noopener noreferrer" target="_blank">
+          SPU's latest surface water analysis
+        </a>
+        , so the six-month flush interval below matters more for homes on well water or in the
+        region's harder-water pockets than for most Seattle city addresses.
+      </p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>An annual tank flush:</strong> Draining a few gallons and refilling the tank clears
+          sediment before it hardens.{" "}
+          <a href="https://www.angi.com/articles/how-often-should-i-flush-my-water-heater.htm" rel="noopener noreferrer" target="_blank">
+            Angi
+          </a>{" "}
+          recommends doing this at least once a year, or roughly every six months in a hard water
+          area.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>An anode rod check:</strong> Most manufacturers call for checking it every three
+          to five years and replacing it once more than half the metal is gone, per{" "}
+          <a href="https://www.angi.com/articles/how-to-replace-anode-rod-in-water-heater.htm" rel="noopener noreferrer" target="_blank">
+            Angi's anode rod guide
+          </a>
+          . A new rod costs roughly $20 to $50, with labor on top if a plumber installs it.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>A pressure relief valve test:</strong> This valve is the tank's safety release if
+          pressure builds past a safe level. It should be tested as part of a routine service, not
+          just repaired after it already failed.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>A visual check for rust or moisture:</strong> Corrosion around the fittings or on
+          the tank itself is an early warning of a leak and is worth catching early.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>A temperature check at 120 degrees:</strong> The Department of Energy's{" "}
+          <a href="https://basc.pnnl.gov/diy-guides/check-water-heater-temperature" rel="noopener noreferrer" target="_blank">
+            Building America guide
+          </a>{" "}
+          recommends turning a water heater down to 120 degrees Fahrenheit, the setting the EPA
+          recommends to prevent scalding. It may also slow the same mineral buildup and corrosion
+          this checklist is trying to prevent.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${WHM_IMG_DIR}/maintenance-checklist-how-often.webp`}
+        alt="A five-item water heater maintenance checklist showing how often to flush the tank, check the anode rod, test the relief valve, check for rust and set the temperature"
+        width={1456}
+        height={819}
+        caption="Five checks and how often each one is due."
+      />
+
+      <h2>What Skipping It Actually Costs You</h2>
+      <p>
+        Our <a href="/services/water-heaters">water heater service page</a> puts a tank's typical
+        lifespan at 8 to 12 years, and routine maintenance can add another 5 to 10 years on top of
+        that. Skip it, and the opposite happens faster than most homeowners expect.{" "}
+        <a href="https://www.energystar.gov/products/ask-the-experts/when-should-you-replace-your-water-heater" rel="noopener noreferrer" target="_blank">
+          ENERGY STAR
+        </a>{" "}
+        suggests planning for replacement once a unit passes the 10 year mark, which sits close to
+        the earliest end of that lifespan, not the latest.
+      </p>
+      <p>
+        The parts that fail from neglect are also the cheap ones to replace early. A worn heating
+        element or thermostat typically runs $150 to $300 to replace with a professional, per{" "}
+        <a href="https://www.angi.com/articles/how-much-does-it-cost-repair-water-heater.htm" rel="noopener noreferrer" target="_blank">
+          Angi's cost data
+        </a>
+        . A full tank replacement runs well into four figures by comparison. Maintenance is the gap
+        between those two numbers. For a full breakdown of what a tank or tankless replacement
+        actually costs in Seattle, see our{" "}
+        <a href="/blog/water-heater-replacement-cost-seattle">water heater replacement cost guide</a>.
+      </p>
+      <ArticleFigure
+        src={`${WHM_IMG_DIR}/maintenance-cost-vs-replacement.webp`}
+        alt="Water heater lifespan with and without maintenance, and the cost of an anode rod or heating element compared with a full tank replacement"
+        width={1456}
+        height={819}
+        caption="Cheap parts now, or a new tank sooner."
+      />
+
+      <h2>When Maintenance Is Not Enough Anymore</h2>
+      <p>
+        Maintenance slows the clock, it does not stop it. Rusty water, a tank leaking at its base,
+        or hot water that runs out faster than it used to are signs the unit needs a technician's
+        look, not another flush. Our{" "}
+        <a href="/services/plumbing/hot-water-system-repair">hot water system repair team</a> can
+        tell you which one it is before anything gets replaced. For a household already due for a
+        new unit, a{" "}
+        <a href="/services/plumbing/tankless-water-heaters">tankless system</a> is worth pricing
+        too. It costs more to install but is rated for 20 or more years, roughly double a tank's
+        lifespan.
+      </p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: How often should a water heater actually be flushed?</strong>
+        <br />
+        A: At least once a year for most households, or about every six months in a hard water
+        area, per{" "}
+        <a href="https://www.angi.com/articles/how-often-should-i-flush-my-water-heater.htm" rel="noopener noreferrer" target="_blank">
+          Angi's maintenance guidance
+        </a>
+        .
+      </p>
+      <p>
+        <strong>Q: Does a tankless water heater need this kind of maintenance too?</strong>
+        <br />
+        A: Yes, in a different form. Tankless units do not collect tank sediment, but{" "}
+        <a href="https://www.angi.com/articles/descale-tankless-water-heater.htm" rel="noopener noreferrer" target="_blank">
+          Angi
+        </a>{" "}
+        recommends descaling them at least once a year, more often with hard water, since mineral
+        buildup can clog components and shorten the unit's life.
+      </p>
+      <p>
+        <strong>Q: What does the anode rod actually do?</strong>
+        <br />
+        A: It corrodes in place of the tank. The rod is made of a more reactive metal, so it draws
+        the corrosion toward itself and away from the steel tank until it wears down, at which
+        point it needs replacing.
+      </p>
+      <p>
+        <strong>Q: Can this maintenance be done without a plumber?</strong>
+        <br />
+        A: A tank flush is within reach for a confident homeowner. Testing the pressure relief valve
+        and inspecting or replacing an anode rod are easier to get wrong, and a missed step on
+        either one is not something you want to discover later.
+      </p>
+
+      <h2>Need Help With Your Water Heater?</h2>
+      <p>
+        All Phase Plumbing handles water heater maintenance, repair, and replacement for tank and
+        tankless units across Seattle and the surrounding area. See{" "}
+        <a href="/services/water-heaters">water heaters</a> for routine service,{" "}
+        <a href="/services/plumbing/hot-water-system-repair">hot water system repair</a> if
+        something is already wrong, or{" "}
+        <a href="/services/plumbing/tankless-water-heaters">tankless water heaters</a> if you are
+        weighing a switch. Call <TrackedPhoneLink /> to get a unit looked at before a small problem
+        becomes a big one.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
