@@ -2000,6 +2000,500 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const PI_IMG_DIR = "/images/blog/plumbing-inspection-before-buying-home";
+
+STATIC_ARTICLES.push({
+  slug: "plumbing-inspection-before-buying-home",
+  title: "Buying a Home in King County? A 10-Minute Plumbing Inspection Checklist",
+  metaTitle: "Plumbing Inspection Before Buying a Home in King County",
+  description:
+    "Buying a home in King County? Use this 10-minute plumbing checklist to spot warning signs, check your sewer, and avoid costly surprises.",
+  date: "December 4, 2026",
+  category: "Home Buying",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${PI_IMG_DIR}/plumbing-inspection-cover.webp`,
+  imageAlt:
+    "Where plumbing problems can hide inside a home: wall plumbing, under-floor drains, the utility area and the underground side sewer",
+  ogImage: `${PI_IMG_DIR}/plumbing-inspection-og.jpg`,
+  body: (
+    <>
+      <p>
+        A home may look flawless during an open house while hiding plumbing problems that could
+        cost thousands of dollars to repair. Leaks, corroded pipes, drainage issues, and
+        underground sewer damage often go unnoticed because much of the plumbing system is out of
+        sight.
+      </p>
+      <p>
+        A plumbing inspection before buying a home can help you identify warning signs, ask
+        informed questions, and avoid unexpected repair expenses. While a 10-minute walkthrough
+        cannot replace a professional inspection, it is a useful first step.
+      </p>
+      <p>If you're purchasing a home in King County, here's what to check before closing.</p>
+
+      <h2>Minutes 1–2: Review the Seller Disclosure</h2>
+      <p>
+        Start with the seller's property disclosure statement. Under Washington's{" "}
+        <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020" rel="noopener noreferrer" target="_blank">
+          RCW 64.06.020
+        </a>
+        , sellers of most residential properties must provide a written disclosure unless an
+        exemption applies or the buyer waives it.
+      </p>
+      <p>Pay particular attention to the sewer and septic section:</p>
+      <ul>
+        <li>Is the property connected to a public sewer or septic system?</li>
+        <li>Are all plumbing fixtures connected to the system?</li>
+        <li>Are there known sewer or septic problems?</li>
+      </ul>
+      <p>
+        Remember, the disclosure reflects what the seller knows. It isn't a guarantee that the
+        plumbing is problem-free.
+      </p>
+      <p>
+        Ask for repair invoices, inspection reports, and contractor details if previous leaks or
+        drainage problems are reported. Answers marked "don't know" deserve follow-up, too.
+      </p>
+
+      <h2>Minutes 3–4: Inspect the Water Heater</h2>
+      <p>Locate the water heater and check its surroundings.</p>
+      <p>Look for:</p>
+      <ul>
+        <li>Water pooling or dampness around the base.</li>
+        <li>Rust or corrosion on the tank and connections.</li>
+        <li>Signs of previous leaks or water damage.</li>
+        <li>Missing or visibly damaged components.</li>
+      </ul>
+      <p>
+        Check the manufacturer's label for the installation or manufacturing date. If it isn't
+        available, ask the seller when the unit was installed.
+      </p>
+      <p>
+        According to a{" "}
+        <a href="https://www.energy.gov/sites/prod/files/2013/11/f5/ess_o-and-m-guide.pdf" rel="noopener noreferrer" target="_blank">
+          U.S. Department of Energy guide
+        </a>
+        , a typical hot water heater may need replacement every 10–15 years.
+      </p>
+      <ArticleFigure
+        src={`${PI_IMG_DIR}/water-heater-checks.webp`}
+        alt="Four things to check on a water heater before buying a home: tank condition, the base, the connections and the age on the label"
+        width={1456}
+        height={819}
+        caption="Tank condition, the base, the connections and the label date tell you most of what a quick look can."
+      />
+      <p>
+        An older unit isn't necessarily defective, but its age could indicate an upcoming
+        replacement expense. Consider its condition and maintenance history when planning your
+        budget.
+      </p>
+
+      <h2>Minutes 5–6: Test Fixtures and Check for Water Damage</h2>
+      <p>
+        Turn on faucets, flush toilets, and run water in showers and tubs. Observe water pressure,
+        drainage speed, unusual sounds, and how quickly hot water arrives.
+      </p>
+      <p>Open the cabinets beneath the kitchen and bathroom sinks, too.</p>
+      <p>Watch for:</p>
+      <ul>
+        <li>Damp cabinet floors or water stains.</li>
+        <li>Corroded supply lines and pipe connections.</li>
+        <li>Peeling paint or discoloration.</li>
+        <li>Bubbling drywall or ceiling stains.</li>
+        <li>Water collecting around toilet bases.</li>
+      </ul>
+      <ArticleFigure
+        src={`${PI_IMG_DIR}/hidden-leak-warning-signs.webp`}
+        alt="Four warning signs of hidden plumbing leaks: under-sink moisture, pipe corrosion, ceiling stains and peeling paint"
+        width={1456}
+        height={819}
+        caption="Visible signs like these can point to water damage. A professional assessment can find the source."
+      />
+      <p>
+        Discoloration, bubbling, and peeling can indicate water damage. Also listen for banging,
+        hissing, or other unusual pipe noises.
+      </p>
+      <p>Don't dismiss a small stain as an old repair without asking the seller about its cause.</p>
+
+      <h2>Minute 7: Locate the Main Water Shut-Off Valve</h2>
+      <p>
+        Ask the seller or agent to show you the main water shut-off valve. Depending on the
+        property, it may be in a basement, garage, utility area, or near where the water supply
+        enters the house.
+      </p>
+      <p>Check that it is accessible and has no visible corrosion or damage.</p>
+      <p>
+        Knowing where the valve is can help limit water damage if a pipe bursts or a serious leak
+        develops.
+      </p>
+
+      <h2>Minutes 8–10: Check Drains and Ask About the Side Sewer</h2>
+      <p>Run water through sinks, showers, and tubs. Flush toilets and watch for:</p>
+      <ul>
+        <li>Unusually slow drainage.</li>
+        <li>Gurgling sounds.</li>
+        <li>Unpleasant sewer odors.</li>
+        <li>Water backing up into other fixtures.</li>
+      </ul>
+      <p>
+        These symptoms may indicate drainage or sewer problems that need further investigation.
+      </p>
+      <p>
+        Don't overlook the side sewer. This underground pipe connects the property's plumbing to
+        the public sewer main. In Seattle, property owners are generally responsible for their
+        private side sewer up to the public sewer connection, including certain root-related
+        problems.
+      </p>
+      <p>
+        <a href="https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/maintenance" rel="noopener noreferrer" target="_blank">
+          Seattle Public Utilities recommends having the side sewer inspected before purchasing a
+          property
+        </a>
+        .
+      </p>
+      <p>
+        A sewer camera inspection lets a professional examine the inside of the pipe for root
+        intrusion, cracks, blockages, and other defects that a visual walkthrough cannot reveal.
+      </p>
+      <p>
+        Don't assume a sewer scope is included in your general home inspection. Confirm what your
+        inspection covers.
+      </p>
+      <p>
+        You can also review available side sewer records through the Seattle Department of
+        Construction and Inspections. To ask whether Seattle Public Utilities has an inspection
+        video of the connection, contact{" "}
+        <a href="mailto:SideSewerRequests@seattle.gov">SideSewerRequests@seattle.gov</a>.
+      </p>
+      <p>
+        For examples of common sewer problems, see{" "}
+        <a href="https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/defects-and-issues" rel="noopener noreferrer" target="_blank">
+          Seattle's Side Sewer Defects and Issues guide
+        </a>
+        .
+      </p>
+
+      <h2>Five Questions to Ask Before Buying</h2>
+      <p>Before making an offer or proceeding toward closing, ask the seller or agent:</p>
+      <ul>
+        <li>How old is the water heater, and who installed it?</li>
+        <li>Has the property experienced leaks, flooding, or sewer backups?</li>
+        <li>Were previous plumbing repairs completed by licensed professionals?</li>
+        <li>Are sewer camera inspection reports or side sewer repair records available?</li>
+        <li>Does the property have a backwater valve, and has it been maintained?</li>
+      </ul>
+      <p>
+        If a backwater valve is installed, remember that Seattle Public Utilities places
+        maintenance responsibility on the property owner.
+      </p>
+
+      <h2>Plumbing Red Flags You Shouldn't Ignore</h2>
+      <div className="not-prose my-6 overflow-x-auto rounded-xl border border-border">
+        <table className="w-full text-sm">
+          <thead className="bg-secondary/60 text-primary">
+            <tr>
+              <th className="text-left p-3 font-semibold border-b border-border">Warning sign</th>
+              <th className="text-left p-3 font-semibold border-b border-border">Why it matters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td className="p-3 border-b border-border">Rust or moisture near the water heater</td>
+              <td className="p-3 border-b border-border">Possible leakage or corrosion</td>
+            </tr>
+            <tr>
+              <td className="p-3 border-b border-border">Stains or bubbling paint</td>
+              <td className="p-3 border-b border-border">Possible water intrusion</td>
+            </tr>
+            <tr>
+              <td className="p-3 border-b border-border">Multiple slow or gurgling drains</td>
+              <td className="p-3 border-b border-border">Potential drainage or sewer issue</td>
+            </tr>
+            <tr>
+              <td className="p-3 border-b border-border">Unpleasant sewer odors</td>
+              <td className="p-3 border-b border-border">Possible sewer or drainage problem</td>
+            </tr>
+            <tr>
+              <td className="p-3">Missing repair records</td>
+              <td className="p-3">Previous work is harder to verify</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        One warning sign doesn't automatically mean a major defect. However, several warning signs
+        warrant a closer professional assessment.
+      </p>
+
+      <h2>What a 10-Minute Walkthrough Can't Reveal</h2>
+      <p>
+        A walkthrough cannot identify every hidden leak, inspect buried sewer pipes, or establish
+        the condition of plumbing behind walls and beneath floors.
+      </p>
+      <p>
+        That's why a plumbing inspection before buying a home is worth considering, particularly
+        for older properties. A professional can assess areas that a quick visual check cannot
+        reach, including underground sewer lines and concealed plumbing connections.
+      </p>
+      <p>
+        Consider arranging a professional plumbing inspection, sewer camera inspection, or leak
+        detection assessment before closing. Identifying problems early gives you time to
+        understand potential repair costs, request further evaluations, and discuss concerns before
+        finalizing the purchase.
+      </p>
+
+      <h2>Buying a Home in King County? Let All Phase Plumbing Help</h2>
+      <p>A new home should bring excitement, not unexpected plumbing expenses.</p>
+      <p>
+        All Phase Plumbing is a licensed, family-owned plumbing company serving King and Pierce
+        counties since 1989. Whether you're checking an older property's sewer line or
+        investigating signs of hidden leaks, our team can help you understand the condition of your
+        plumbing system.
+      </p>
+      <ul>
+        <li>
+          <a href="/services/sewer-services">Sewer Camera Inspections</a>: identify root intrusion,
+          cracks, blockages, and other potential sewer line problems.
+        </li>
+        <li>
+          <a href="/services/plumbing/leak-detection">Professional Leak Detection</a>: locate
+          hidden leaks before they lead to more extensive water damage.
+        </li>
+        <li>
+          <a href="/services/water-heaters">Water Heater Services</a>: assess water heater
+          concerns and explore repair or replacement options.
+        </li>
+      </ul>
+      <p>
+        Planning to purchase a home? <a href="/contact">Contact All Phase Plumbing</a> or call{" "}
+        <TrackedPhoneLink /> to discuss your inspection needs and take the next step toward a more
+        confident home purchase.
+      </p>
+    </>
+  ),
+});
+
+const DC_IMG_DIR = "/images/blog/is-drain-cleaner-bad-for-pipes-seattle";
+
+STATIC_ARTICLES.push({
+  slug: "is-drain-cleaner-bad-for-pipes-seattle",
+  title: "Stop Pouring Drain Cleaner Down Your Pipes: What Your Plumber Wishes You Knew",
+  metaTitle: "Is Drain Cleaner Bad for Pipes? What Plumbers Wish You Knew",
+  description:
+    "Is drain cleaner bad for pipes? Seattle plumbers explain what lye cleaners do, why a clog that won't clear needs a camera, and what to try first.",
+  date: "December 4, 2026",
+  category: "Drain Cleaning",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${DC_IMG_DIR}/drain-cleaner-cover.webp`,
+  imageAlt:
+    "Drain cleaner poured into a sink: sodium hydroxide (lye) releasing heat against a clog in the trap",
+  ogImage: `${DC_IMG_DIR}/drain-cleaner-og.jpg`,
+  body: (
+    <>
+      <p>
+        Most of us have been there. The kitchen sink drains slowly, a bottle of drain opener is
+        under the cabinet, and one pour seems easier than a phone call. At All Phase Plumbing, we
+        understand the temptation. We also know what that bottle is, and what it leaves behind
+        when it fails. Our <a href="/services/drain-cleaning">drain cleaning page</a> says it
+        plainly: we don't recommend chemical drain cleaners. Here is why, with sources you can
+        check.
+      </p>
+
+      <h2>The Short Version</h2>
+      <ul>
+        <li>
+          Some liquid drain openers rely on lye (sodium hydroxide), which U.S. health agencies
+          describe as very corrosive.
+        </li>
+        <li>
+          If the product doesn't clear the clog, it stays in the pipe, and it is still there when
+          a plumber opens the trap.
+        </li>
+        <li>
+          Start with a plunger or a hand snake. A drain that keeps slowing down needs a camera, not
+          another bottle.
+        </li>
+      </ul>
+
+      <h2>What Is Actually in the Bottle</h2>
+      <p>
+        Sodium hydroxide, also called lye, is a poisonous ingredient found in some drain cleaners,
+        and{" "}
+        <a href="https://medlineplus.gov/ency/article/002779.htm" rel="noopener noreferrer" target="_blank">
+          MedlinePlus
+        </a>{" "}
+        warns these products can harm you if you swallow them, breathe them in, or get them on your
+        skin or eyes. Others use acids, and{" "}
+        <a href="https://ufhealth.org/conditions-and-treatments/drainpipe-cleaners" rel="noopener noreferrer" target="_blank">
+          UF Health
+        </a>{" "}
+        lists hydrochloric acid and sulfuric acid alongside lye and potassium hydroxide. The CDC's
+        toxicology agency calls sodium hydroxide{" "}
+        <a href="https://www.atsdr.cdc.gov/toxfaqs/tfacts178.pdf" rel="noopener noreferrer" target="_blank">
+          very corrosive
+        </a>{" "}
+        and notes it is commonly present in commercial drain and oven cleaners.
+      </p>
+      <p>
+        These products are designed to break down certain types of organic material, such as hair
+        and grease. However, not every blockage is made of material a chemical cleaner can
+        dissolve. A foreign object, accumulated mineral scale, or a problem further along the sewer
+        line requires a different approach. Using a stronger dose doesn't necessarily solve the
+        underlying problem.
+      </p>
+
+      <h2>It Can Burn, and You May Not Feel It Right Away</h2>
+      <p>
+        The same federal fact sheet says skin contact with sodium hydroxide can cause severe burns
+        with deep ulcerations. Pain shows within about three minutes, but contact with dilute
+        solutions may not cause symptoms for several hours. That matters because splashes don't
+        only happen when you pour. They can happen later, when someone takes the trap apart.
+      </p>
+      <p>
+        If product gets on skin or in eyes, UF Health says to flush with lots of water for at least
+        15 minutes and to call Poison Help at 1-800-222-1222.
+      </p>
+      <ArticleFigure
+        src={`${DC_IMG_DIR}/failed-clog-blocked-trap.webp`}
+        alt="A plumber inspecting a blocked P-trap where chemical residue from a failed drain cleaner is still sitting in the pipe"
+        width={1456}
+        height={819}
+        caption="When a drain cleaner fails, the chemical stays in the trap with the clog."
+      />
+      <p>
+        Another important precaution: never mix different drain cleaners or combine them with
+        household products such as bleach. Different chemical ingredients can react unpredictably
+        and create additional hazards. Always keep the original product container available so a
+        plumber or poison specialist can identify what was used.
+      </p>
+
+      <h2>What It Can Do to Your Pipes</h2>
+      <p>
+        We want to be straight with you. ATSDR says sodium hydroxide{" "}
+        <a href="https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=248&toxid=45" rel="noopener noreferrer" target="_blank">
+          releases substantial heat
+        </a>{" "}
+        when dissolved in water or neutralized, and its{" "}
+        <a href="https://wwwn.cdc.gov/TSP/PHS/PHS.aspx?phsid=246&toxid=45" rel="noopener noreferrer" target="_blank">
+          medical guidance
+        </a>{" "}
+        describes it as corrosive to most metals. A fully blocked drain holds the product against
+        one spot of pipe.
+      </p>
+      <p>
+        What we could not find is a government study measuring how much damage a retail drain
+        cleaner does to household plumbing, so we won't hand you a number. The caution still makes
+        sense here. As we noted in our{" "}
+        <a href="/blog/puget-sound-winter-plumbing-survival-guide">winter plumbing guide</a>, many
+        older Seattle and Tacoma homes still have galvanized steel or older copper lines, and
+        nobody should experiment on a pipe they can't see.
+      </p>
+      <p>
+        The condition of the plumbing matters, too. Older pipes may already have corrosion,
+        buildup, or weakened sections. Repeatedly exposing an unknown plumbing system to harsh
+        chemicals is an unnecessary gamble, especially when the blockage may be caused by something
+        the cleaner cannot reach.
+      </p>
+
+      <h2>The Clog Is Still There</h2>
+      <p>
+        A bottle can't tell you why a drain is clogged. Hair in a bathroom trap is one thing. A
+        line that slows down every few weeks can point further out, to{" "}
+        <a href="/blog/preventing-tree-root-damage-sewer-lines">tree roots in the sewer line</a> or
+        the kind of problem behind{" "}
+        <a href="/blog/sewer-backup-after-rain-seattle">drains that back up when it rains</a>.
+        Pouring more product on top treats the symptom. A{" "}
+        <a href="/services/sewer-services">sewer camera inspection</a> shows the cause.
+      </p>
+      <p>
+        A recurring blockage is worth investigating rather than repeatedly treating. If multiple
+        fixtures are draining slowly, you hear gurgling sounds, or water backs up in another drain
+        when you use the sink, the problem may involve a shared drain or the main sewer line.
+      </p>
+      <ArticleFigure
+        src={`${DC_IMG_DIR}/drain-clog-types.webp`}
+        alt="Not every drain clog is the same: hair and soap, grease buildup, mineral scale and tree roots, with a camera inspection revealing the cause"
+        width={1456}
+        height={819}
+        caption="Hair, grease, scale and roots need different fixes. A camera shows which one you have."
+      />
+      <p>
+        If you did use a cleaner and it failed, tell the plumber which product and when, before
+        anyone opens the trap.
+      </p>
+
+      <h2>What to Try First</h2>
+      <p>
+        Start with a cup plunger. Consumer Reports says{" "}
+        <a href="https://www.consumerreports.org/appliances/drain-cleaners/how-to-choose-and-use-a-drain-cleaner-a1022501780" rel="noopener noreferrer" target="_blank">
+          cup plungers work best
+        </a>{" "}
+        on sink and tub drains, with a flange plunger for toilets. Then try a plumber's snake.
+      </p>
+      <p>
+        For better results, make sure the plunger forms a good seal around the drain opening. Use
+        steady, controlled pushes and pulls rather than splashing water around. If you use a hand
+        snake, follow its instructions and avoid forcing it through resistance. These simple tools
+        can often handle minor clogs without introducing corrosive chemicals into your plumbing.
+      </p>
+      <p>
+        If neither works, call All Phase Plumbing. Our{" "}
+        <a href="/residential">residential drain crews</a> use professional augers, hydro jetting
+        and camera inspection to clear grease, hair, scale and tree roots.
+      </p>
+      <ArticleFigure
+        src={`${DC_IMG_DIR}/what-to-try-instead.webp`}
+        alt="Skip the chemicals: a cup plunger and hand snake at home, then a professional auger, hydro jetting and camera inspection"
+        width={1456}
+        height={819}
+        caption="Plunger and snake first. If the clog survives both, it is time for professional tools."
+      />
+      <p>
+        Already poured it? Don't add a second product or attempt to neutralize the cleaner with
+        another chemical. Keep children and pets away, open a window if you can do so safely, and
+        call us before anyone opens the trap, with the product name ready. If anyone was exposed,
+        call Poison Help at 1-800-222-1222.
+      </p>
+
+      <h2>Frequently Asked Questions</h2>
+      <p>
+        <strong>Q: Is drain cleaner bad for pipes?</strong>
+        <br />
+        A: The chemicals in it are corrosive and release heat, per ATSDR. How much harm a given
+        product does to a given pipe is not something we found measured, so the safest path is a
+        plunger or snake first.
+      </p>
+      <p>
+        <strong>Q: Is it safe if I am careful?</strong>
+        <br />
+        A: Health agencies document severe burns from lye, and symptoms from dilute contact can be
+        delayed by hours. Careful use lowers the risk but doesn't remove it.
+      </p>
+      <p>
+        <strong>Q: What if a plunger and snake don't work?</strong>
+        <br />
+        A: Call a plumber. A clog that survives both is usually deeper than the drain opening, and
+        a camera will show where.
+      </p>
+      <p>
+        <strong>Q: What should I do if it gets on my skin or eyes?</strong>
+        <br />
+        A: Flush with plenty of water for at least 15 minutes and call Poison Help at
+        1-800-222-1222.
+      </p>
+
+      <h2>Why Tukwila Trusts All Phase Plumbing</h2>
+      <p>
+        All Phase Plumbing is a family-owned crew of licensed plumbers based in Tukwila, serving
+        Seattle, Renton, Kent, Bellevue, Tacoma and the Greater Seattle area since 1989. Book
+        before 2pm Monday to Friday for same-day service, or call any hour for emergencies. Call{" "}
+        <TrackedPhoneLink /> for a clogged drain that won't quit.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }

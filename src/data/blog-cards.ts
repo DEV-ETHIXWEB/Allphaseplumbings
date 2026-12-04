@@ -24,6 +24,34 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "is-drain-cleaner-bad-for-pipes-seattle",
+    title: "Stop Pouring Drain Cleaner Down Your Pipes: What Your Plumber Wishes You Knew",
+    excerpt:
+      "What lye drain cleaners actually do, why a clog that won't clear needs a camera, and what to try before reaching for the bottle…",
+    date: "December 4, 2026",
+    comments: "No Comments",
+    img: "/images/blog/is-drain-cleaner-bad-for-pipes-seattle/drain-cleaner-cover.webp",
+    thumb: "/images/blog/is-drain-cleaner-bad-for-pipes-seattle/drain-cleaner-thumb.webp",
+    imgAlt: "Drain cleaner poured into a sink with lye releasing heat against a clog",
+    services: ["/services/drain-cleaning", "/services/sewer-services", "/services/hydro-jetting"],
+  },
+  {
+    slug: "plumbing-inspection-before-buying-home",
+    title: "Buying a Home in King County? A 10-Minute Plumbing Inspection Checklist",
+    excerpt:
+      "What to check in the seller disclosure, the water heater, fixtures, drains and the side sewer before you close on a King County home…",
+    date: "December 4, 2026",
+    comments: "No Comments",
+    img: "/images/blog/plumbing-inspection-before-buying-home/plumbing-inspection-cover.webp",
+    thumb: "/images/blog/plumbing-inspection-before-buying-home/plumbing-inspection-thumb.webp",
+    imgAlt: "Cutaway house showing where plumbing problems can hide, from wall pipes to the side sewer",
+    services: [
+      "/services/sewer-services",
+      "/services/plumbing/leak-detection",
+      "/services/water-heaters",
+    ],
+  },
+  {
     slug: "water-heater-maintenance-checklist-seattle",
     title: "Water Heater Maintenance Checklist: What Seattle Skips",
     excerpt:
