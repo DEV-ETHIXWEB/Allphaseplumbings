@@ -28,6 +28,7 @@ import { GoogleReviewProof } from "@/components/ui/GoogleReviewProof";
 import { getCityBySlug } from "@/data/service-area-cities";
 import { Recaptcha } from "@/components/ui/Recaptcha";
 import { useRecaptchaGate } from "@/hooks/use-recaptcha-gate";
+import { CallConsent } from "@/components/ui/call-consent";
 import { submitLeadFromForm } from "@/lib/lead-form";
 import { ServicePicker } from "@/components/ui/ServicePicker";
 import { useServicePicker } from "@/hooks/use-service-picker";
@@ -772,6 +773,7 @@ function Contact({ area }: { area: AreaContent }) {
                       Please confirm you're not a robot to continue.
                     </p>
                   )}
+                  <CallConsent className="text-white/90" />
                   <StarBorder
                     type="submit"
                     className="inline-block active:scale-[0.98] transition-all"

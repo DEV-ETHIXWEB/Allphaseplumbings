@@ -19,6 +19,7 @@ import Particles from "@/components/ui/Particles";
 import mascotWatermark from "@/assets/mascot watermark.svg";
 import { Recaptcha } from "@/components/ui/Recaptcha";
 import { useRecaptchaGate } from "@/hooks/use-recaptcha-gate";
+import { CallConsent } from "@/components/ui/call-consent";
 import { submitLeadFromForm } from "@/lib/lead-form";
 import { ServicePicker } from "@/components/ui/ServicePicker";
 import { useServicePicker } from "@/hooks/use-service-picker";
@@ -252,6 +253,7 @@ function SidebarContactCard() {
             Please confirm you're not a robot to continue.
           </p>
         )}
+        <CallConsent className="text-white/90" />
         <button
           type="submit"
           className="w-full bg-[#F5C842] text-[#1E3A6E] font-bold text-[15px] py-3 rounded-md border-2 border-[#1E3A6E] hover:bg-[#f0c030] transition-colors"

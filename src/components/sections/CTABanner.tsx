@@ -4,6 +4,7 @@ import { useSiteOptions } from "@/hooks/use-site-options";
 import { StarBorder } from "@/components/ui/StarBorder";
 import { Recaptcha } from "@/components/ui/Recaptcha";
 import { useRecaptchaGate } from "@/hooks/use-recaptcha-gate";
+import { CallConsent } from "@/components/ui/call-consent";
 import { submitLeadFromForm } from "@/lib/lead-form";
 import { ServicePicker } from "@/components/ui/ServicePicker";
 import { useServicePicker } from "@/hooks/use-service-picker";
@@ -199,6 +200,7 @@ export function CTABanner() {
                       Please confirm you're not a robot to continue.
                     </p>
                   )}
+                  <CallConsent className="text-gray-500" />
                   <p className="text-[12px] leading-snug text-gray-500">
                     By submitting this form and signing up for texts, you consent to receive
                     messages from All Phase Plumbing. Msg &amp; data rates may apply. Reply STOP to

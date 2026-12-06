@@ -31,6 +31,8 @@ export interface LeadPayload {
   /** "residential" | "commercial" where the form distinguishes. */
   serviceType?: string;
   smsOptIn?: boolean;
+  /** The form showed the <CallConsent /> line, so Grace may call this person back. Not part of the email. */
+  callConsent?: boolean;
   /** Chatbot: e.g. "EMERGENCY: call back immediately" or "ASAP". */
   urgency?: string;
   /** Chatbot: when the customer would like the visit ("Tomorrow (morning)"). */
