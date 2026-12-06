@@ -47,6 +47,8 @@ export async function submitLeadFromForm(
     // An uncontrolled checkbox named "smsOptIn" shows up in FormData only when
     // checked. Forms that track it in React state override this via `extra`.
     smsOptIn: fd.get("smsOptIn") != null ? true : undefined,
+    // Every form using this helper shows <CallConsent /> above its button.
+    callConsent: true,
     // `extra` wins: state-driven fields (custom dropdowns, tabs, controlled ZIP)
     // are passed explicitly and should override anything read from the form.
     ...extra,

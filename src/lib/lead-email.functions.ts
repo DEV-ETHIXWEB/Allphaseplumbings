@@ -22,6 +22,7 @@
  */
 
 import { createServerFn } from "@tanstack/react-start";
+import { requestGraceCall } from "@/lib/form-callback";
 import { buildLeadEmail, type LeadPayload } from "@/lib/lead-email-template";
 
 export type { LeadPayload };
@@ -79,74 +80,81 @@ function logUndeliveredLead(data: LeadPayload, reason: string): void {
 export const sendLeadEmail = createServerFn({ method: "POST" })
   .inputValidator((data: LeadPayload) => data)
   .handler(async ({ data }) => {
-    const apiKey = process.env.RESEND_API_KEY;
-    if (!apiKey) {
-      console.error("[lead-email] RESEND_API_KEY not set — lead NOT emailed:", data);
-      logUndeliveredLead(data, "not-configured");
-      return { success: false, reason: "not-configured" as const };
-    }
+    // Side by side, so neither the email nor Grace's call waits for, or
+    // depends on, the other.
+    const [result] = await Promise.all([emailLead(data), requestGraceCall(data)]);
+    return result;
+  });
 
-    const recipients = getRecipients();
-    const bcc = getBcc();
-    const from = process.env.RESEND_FROM || DEFAULT_FROM;
+async function emailLead(data: LeadPayload) {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    console.error("[lead-email] RESEND_API_KEY not set — lead NOT emailed:", data);
+    logUndeliveredLead(data, "not-configured");
+    return { success: false, reason: "not-configured" as const };
+  }
 
-    const { subject, html, text } = buildLeadEmail(data);
+  const recipients = getRecipients();
+  const bcc = getBcc();
+  const from = process.env.RESEND_FROM || DEFAULT_FROM;
 
-    const body = JSON.stringify({
-      from,
-      to: [recipients[0]],
-      cc: recipients.slice(1),
-      // Silent dev-team copy. Invisible to the To:/Cc: (shop) recipients.
-      bcc: bcc.length ? bcc : undefined,
-      reply_to: data.email || undefined,
-      subject,
-      html,
-      text,
-    });
+  const { subject, html, text } = buildLeadEmail(data);
 
-    /* Two attempts, because a single transient network blip or Resend 5xx used
+  const body = JSON.stringify({
+    from,
+    to: [recipients[0]],
+    cc: recipients.slice(1),
+    // Silent dev-team copy. Invisible to the To:/Cc: (shop) recipients.
+    bcc: bcc.length ? bcc : undefined,
+    reply_to: data.email || undefined,
+    subject,
+    html,
+    text,
+  });
+
+  /* Two attempts, because a single transient network blip or Resend 5xx used
        to drop a real enquiry permanently: the visitor is shown a success state
        either way, so there was no retry from the user's side and no record of
        the loss. Only transient conditions are retried; a 4xx (bad key,
        unverified domain, malformed payload) will fail identically on a second
        try, so it returns immediately. */
-    const MAX_ATTEMPTS = 2;
-    let lastReason = "unknown";
+  const MAX_ATTEMPTS = 2;
+  let lastReason = "unknown";
 
-    for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
-      try {
-        const res = await fetch("https://api.resend.com/emails", {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${apiKey}`,
-            "Content-Type": "application/json",
-          },
-          body,
-          signal: AbortSignal.timeout(10_000),
-        });
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    try {
+      const res = await fetch("https://api.resend.com/emails", {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+        },
+        body,
+        signal: AbortSignal.timeout(10_000),
+      });
 
-        if (res.ok) return { success: true };
+      if (res.ok) return { success: true };
 
-        const errBody = await res.text().catch(() => "");
-        console.error(
-          `[lead-email] Resend responded ${res.status} (attempt ${attempt}/${MAX_ATTEMPTS})`,
-          errBody,
-        );
-        lastReason = `resend-${res.status}`;
+      const errBody = await res.text().catch(() => "");
+      console.error(
+        `[lead-email] Resend responded ${res.status} (attempt ${attempt}/${MAX_ATTEMPTS})`,
+        errBody,
+      );
+      lastReason = `resend-${res.status}`;
 
-        // Client errors are permanent: retrying cannot change the outcome.
-        if (res.status < 500 && res.status !== 429) break;
-      } catch (err) {
-        console.error(
-          `[lead-email] Resend request failed (attempt ${attempt}/${MAX_ATTEMPTS}):`,
-          err,
-        );
-        lastReason = "request-failed";
-      }
-
-      if (attempt < MAX_ATTEMPTS) await new Promise((r) => setTimeout(r, 500));
+      // Client errors are permanent: retrying cannot change the outcome.
+      if (res.status < 500 && res.status !== 429) break;
+    } catch (err) {
+      console.error(
+        `[lead-email] Resend request failed (attempt ${attempt}/${MAX_ATTEMPTS}):`,
+        err,
+      );
+      lastReason = "request-failed";
     }
 
-    logUndeliveredLead(data, lastReason);
-    return { success: false, reason: "send-failed" as const };
-  });
+    if (attempt < MAX_ATTEMPTS) await new Promise((r) => setTimeout(r, 500));
+  }
+
+  logUndeliveredLead(data, lastReason);
+  return { success: false, reason: "send-failed" as const };
+}

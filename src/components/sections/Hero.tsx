@@ -6,6 +6,7 @@ import mascot from "@/assets/better-mascot.webp";
 import { useTrackedPhone } from "@/hooks/use-site-options";
 import { Recaptcha } from "@/components/ui/Recaptcha";
 import { useRecaptchaGate } from "@/hooks/use-recaptcha-gate";
+import { CallConsent } from "@/components/ui/call-consent";
 import { submitLeadFromForm } from "@/lib/lead-form";
 import { ZipCombobox } from "@/components/ui/ZipCombobox";
 import { isServedZip } from "@/lib/chatbot/service-area";
@@ -643,6 +644,7 @@ export function Hero({
                         Please confirm you're not a robot to continue.
                       </p>
                     )}
+                    <CallConsent />
                     <StarBorder
                       type="submit"
                       color="#F5C842"

@@ -9,6 +9,7 @@ import { useZipGeocode } from "@/hooks/use-zip-geocode";
 import type { ZipLocation } from "@/lib/service-area-geo";
 import { Recaptcha } from "@/components/ui/Recaptcha";
 import { useRecaptchaGate } from "@/hooks/use-recaptcha-gate";
+import { CallConsent } from "@/components/ui/call-consent";
 import { submitLeadFromForm } from "@/lib/lead-form";
 import { ZipCombobox } from "@/components/ui/ZipCombobox";
 import { isServedZip } from "@/lib/chatbot/service-area";
@@ -441,6 +442,7 @@ function ContactFormBox({
                   Please confirm you're not a robot to continue.
                 </p>
               )}
+              <CallConsent />
               <button
                 type="submit"
                 className="inline-flex items-center justify-center active:scale-[0.98] transition-all duration-200
