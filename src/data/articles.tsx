@@ -2746,6 +2746,194 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const UPSELL_IMG_DIR = "/images/blog/is-your-plumber-upselling-you";
+
+STATIC_ARTICLES.push({
+  slug: "is-your-plumber-upselling-you",
+  title: "Is Your Plumber Upselling You? How to Judge Extra Recommendations",
+  metaTitle: "Is Your Plumber Upselling You? Signs to Watch For",
+  description:
+    "Learn how to spot plumber upselling, question unnecessary repairs, and identify recommendations worth the cost before approving extra plumbing work.",
+  date: "December 7, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${UPSELL_IMG_DIR}/plumber-upselling-cover.webp`,
+  imageAlt:
+    "Four kinds of evidence to ask a plumber for before approving a repair: a photo, a pressure test result, camera footage and the failed component",
+  ogImage: `${UPSELL_IMG_DIR}/plumber-upselling-og.jpg`,
+  body: (
+    <>
+      <p>
+        A routine service call can change direction fast. The plumber fixes a leak, then points out
+        a corroded valve and an aging water heater. The estimate grows, and you wonder whether the
+        extra work is necessary or simply a sales pitch.
+      </p>
+      <p>
+        Most plumbers are honest, and added repairs can prevent damage. To spot plumber upselling,
+        ask for evidence, understand the risk of waiting, and find out whether a smaller fix could
+        work. Those standards apply to every company, including ours.
+      </p>
+
+      <h2>Start With Evidence, Not Pressure</h2>
+      <p>
+        A sound recommendation begins with a diagnosis. Ask the plumber to show you what failed and
+        how the proposed work addresses it. Evidence might be a photo, camera footage, pressure
+        reading, test result, or failed part.
+      </p>
+      <p>
+        Be cautious of phrases such as "you really need this." Ask what happens if you wait and what
+        supports the advice. A real risk should be explained clearly, without pressure. If a repair
+        is not urgent, you should have room to review the estimate rather than decide on the spot.
+      </p>
+
+      <h2>Plumbing Recommendations Worth a Second Look</h2>
+      <h3>1. "One leak means the whole house needs repiping."</h3>
+      <p>
+        One pinhole leak does not condemn every pipe. Repiping may make sense when pipes are
+        deteriorating or leaks keep appearing. Ask what the pipes are made of, how many failures
+        have occurred, and whether a section repair could work. See our{" "}
+        <a href="/services/plumbing/repiping">repiping guide</a>.
+      </p>
+      <ArticleFigure
+        src={`${UPSELL_IMG_DIR}/one-leak-or-whole-house-repipe.webp`}
+        alt="An isolated copper pipe leak that needs a localized repair compared with widespread corroded pipes where replacement may be needed"
+        width={1600}
+        height={900}
+        caption="One failed section is a repair. Repeated failures are a different conversation."
+      />
+
+      <h3>2. "Your water heater is old, so replace it."</h3>
+      <p>
+        Age is a reason to plan, not proof of failure. Ask what is wrong: a leaking tank or a
+        repairable part such as a thermostat or heating element. A leaking tank generally needs
+        replacement; a failed component may not. Compare options with the{" "}
+        <a href="/blog/water-heater-maintenance-checklist-seattle">maintenance checklist</a> and{" "}
+        <a href="/blog/water-heater-replacement-cost-seattle">Seattle replacement cost guide</a>.
+      </p>
+
+      <h3>3. "You need a whole-house filter or softener."</h3>
+      <p>
+        Ask what the system is meant to remove. Seattle Public Utilities'{" "}
+        <a href="https://www.seattle.gov/documents/Departments/SPU/Services/Water/Analyses/SPU_Quarterly-Surface-Water-Analysis_02-24-2026.pdf#page=2" rel="noopener noreferrer" target="_blank">
+          water quality analysis
+        </a>{" "}
+        shows relatively low hardness in the city's treated supply. That does not prove a filter is
+        needed in your home. Ask for the concern and relevant test results. See our{" "}
+        <a href="/services/plumbing/water-filtration">water filtration service</a>.
+      </p>
+
+      <h3>4. "Your sewer line needs to be replaced."</h3>
+      <p>
+        For a major sewer repair, ask to see camera footage of the defect, such as a crack, roots,
+        or collapse. Could cleaning or a localized repair address it? Have the plumber point out the
+        exact area of concern in the recording. Review our{" "}
+        <a href="/services/sewer-services">sewer inspection and repair options</a>.
+      </p>
+      <ArticleFigure
+        src={`${UPSELL_IMG_DIR}/sewer-camera-before-replacement.webp`}
+        alt="A sewer camera inside a damaged pipe showing root intrusion, a crack and a collapsed section while a plumber reviews the footage"
+        width={1600}
+        height={900}
+        caption="Roots, a crack and a collapse do not all need the same repair."
+      />
+
+      <h3>5. "Every clog needs hydro jetting."</h3>
+      <p>
+        <a href="/services/hydro-jetting">Hydro jetting</a> removes grease and buildup from suitable
+        pipes, but it is not right for every blockage. A cable may clear a simple clog. Ask why
+        high-pressure cleaning is appropriate and whether the pipe's condition has been assessed.
+      </p>
+
+      <h3>6. "You should buy the maintenance plan today."</h3>
+      <p>
+        A plan may suit older equipment or homeowners who value scheduled service, but it can bundle
+        tasks you do not need. Read the terms and compare the price with paying for each service
+        separately.
+      </p>
+
+      <h2>Recommendations That Can Be Worth the Cost</h2>
+      <p>Some add-ons address measurable risks:</p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>A pressure-reducing valve:</strong> If a gauge shows static pressure above 80 PSI,
+          a regulator may be required. Ask to see the reading with fixtures off. Washington{" "}
+          <a href="https://app.leg.wa.gov/WAC/default.aspx?cite=51-56-003" rel="noopener noreferrer" target="_blank">
+            adopts the 2021 Uniform Plumbing Code
+          </a>
+          , which sets this threshold.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>A failed shut-off valve:</strong> If a main or fixture valve will not close or is
+          leaking, replacement restores a way to stop water. Ask for a demonstration.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>A camera inspection after repeat backups:</strong> A camera can identify what
+          keeps causing a backup and whether cleaning or repair makes sense.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>A sump-pump backup:</strong> If your basement depends on a sump pump, a battery
+          backup may help during a power outage. Ask whether it fits your setup and see the{" "}
+          <a href="/services/plumbing/sump-pumps">sump pump options</a>.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${UPSELL_IMG_DIR}/home-water-pressure-80-psi.webp`}
+        alt="Water pressure gauge at the 80 PSI threshold, measured with fixtures off, with a pressure-reducing valve between the municipal supply and household plumbing"
+        width={1600}
+        height={900}
+        caption="Ask to see the gauge reading, taken with every fixture off."
+      />
+
+      <h2>Questions to Ask Before Approving Extra Work</h2>
+      <p>
+        For non-emergency work, request an itemized estimate. Ask the plumber to separate necessary
+        repairs from optional improvements so you can consider each one on its own. If several
+        solutions are possible, ask for separate prices rather than one bundled total.
+      </p>
+      <ol>
+        <li>What exactly is wrong, and can you show me?</li>
+        <li>What could happen if I wait?</li>
+        <li>Is there a smaller repair, and what are its limits?</li>
+        <li>Can I have the full price and scope in writing?</li>
+        <li>What does the warranty cover and exclude?</li>
+      </ol>
+      <p>
+        Take time to consider the estimate or get a second opinion. A professional should not rush
+        you.
+      </p>
+
+      <h2>Common Questions About Plumbing Upsells</h2>
+      <p>
+        <strong>Q: Is it wrong for a plumber to recommend extra work?</strong>
+        <br />
+        A: No. A technician may find another defect during a diagnosis. It is questionable when the
+        evidence, urgency, or cost is unclear.
+      </p>
+      <p>
+        <strong>Q: Should I get a second opinion on a major repair?</strong>
+        <br />
+        A: For repiping or sewer replacement, a second opinion helps compare options. Do not delay
+        action during an active leak or sewage backup.
+      </p>
+      <p>
+        <strong>Q: Should I approve the work verbally?</strong>
+        <br />
+        A: Get the scope and total price in writing. Confirm what is included and which items are
+        optional.
+      </p>
+
+      <h2>Choose the Repair You Understand</h2>
+      <p>
+        You should know what failed, why the fix is appropriate, and what choices you have. At{" "}
+        <a href="/">All Phase Plumbing</a>, technicians explain their findings and provide flat-rate
+        quotes before work begins. <a href="/contact">Contact the team</a> to discuss a
+        recommendation or schedule a visit, or call <TrackedPhoneLink />.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
