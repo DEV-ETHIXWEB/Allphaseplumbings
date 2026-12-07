@@ -2494,6 +2494,258 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const GAS_IMG_DIR = "/images/blog/signs-of-a-gas-leak-in-your-home";
+
+STATIC_ARTICLES.push({
+  slug: "signs-of-a-gas-leak-in-your-home",
+  title: "What a Gas Leak Actually Smells and Sounds Like",
+  description:
+    "Learn the real signs of a gas leak in your home, from sulfur odors to hissing lines, plus the critical safety steps Seattle homeowners should take first.",
+  date: "December 7, 2026",
+  category: "Gas Safety",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${GAS_IMG_DIR}/gas-leak-cover.webp`,
+  imageAlt:
+    "What a gas leak actually smells and sounds like: a residential gas meter with sulfur odor and hissing sound callouts over the Seattle skyline",
+  ogImage: `${GAS_IMG_DIR}/gas-leak-og.jpg`,
+  body: (
+    <>
+      <p>
+        You walk past the utility room on a cold December evening and catch a faint whiff of rotten
+        eggs. Your furnace just kicked on, your gas water heater is running, and for a second you
+        wonder if it is just a dry floor drain or something much more serious. Knowing the real
+        signs of a gas leak in your home before winter heating season peaks takes the guesswork out
+        of that moment.
+      </p>
+      <p>
+        Gas furnaces, fireplaces, ranges, and water heaters work hardest during Pacific Northwest
+        winters, putting steady demand on older supply lines, shutoff valves, and appliance
+        connectors. When a fitting loosens or a buried pipe corrodes, the warning signs are not
+        always dramatic. Learning what a leak actually smells like, sounds like, and does to your
+        home and health helps you react quickly and keep your family safe.
+      </p>
+
+      <h2>Why Natural Gas Smells Like Rotten Eggs</h2>
+      <p>
+        In its raw state, natural gas is completely colorless, tasteless, and odorless. Because an
+        unodorized leak could fill a room before anyone noticed, utilities inject a sulfur-based
+        chemical called mercaptan into the gas stream. Mercaptan gives natural gas its unmistakable
+        smell of rotten eggs or rotting cabbage.
+      </p>
+      <p>
+        Under{" "}
+        <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-D/part-192/subpart-L/section-192.625" rel="noopener noreferrer" target="_blank">
+          federal pipeline safety rule 49 CFR 192.625
+        </a>
+        , distribution operators must odorize gas so a person with a normal sense of smell can
+        detect it at one-fifth of the lower explosive limit. That works out to roughly 1 percent gas
+        in air, well below the level where natural gas ignites. The margin is designed specifically
+        to give you time to leave the building and call for help.
+      </p>
+      <p>
+        Even so, smell alone is not foolproof. According to{" "}
+        <a href="https://www.cdc.gov/niosh/docs/2021-106/pdfs/2021-106revised012022.pdf" rel="noopener noreferrer" target="_blank">
+          CDC and NIOSH guidance on odor fade
+        </a>
+        , mercaptan can weaken or disappear when leaking gas filters through soil, concrete,
+        drywall, wood, or brand-new steel piping. Winter colds, nasal inflammation, and reduced
+        sense of smell can also blunt your ability to notice it. That is why every household needs
+        to recognize the other physical clues of a leak.
+      </p>
+
+      <h2>What a Gas Leak Actually Sounds Like</h2>
+      <p>
+        When pressurized gas escapes through a compromised pipe or loose union, it makes a distinct
+        noise. According to{" "}
+        <a href="https://www.pse.com/en/safety/natural-gas-safety/detect-a-leak" rel="noopener noreferrer" target="_blank">
+          Puget Sound Energy's natural gas leak safety guide
+        </a>
+        , a small pinhole or loose appliance fitting typically produces a steady hissing or
+        whistling sound, while a larger line break can create a louder roaring noise.
+      </p>
+      <ArticleFigure
+        src={`${GAS_IMG_DIR}/gas-leak-smell-and-sound.webp`}
+        alt="The first two warning signs of a gas leak in your home, sulfur odor from mercaptan and a hissing sound, with the immediate safety step for each"
+        width={1600}
+        height={900}
+        caption="Smell it or hear it, the answer is the same: get out first, then call."
+      />
+      <p>
+        Normal burner ignition makes a brief whoosh that stops once the appliance cycles off. A
+        continuous hiss or whistle that stays audible when the burner is off means gas is escaping
+        under pressure. Do not try to find where it is coming from. If you hear it, leave the house
+        right away and call for help from a safe distance outside.
+      </p>
+
+      <h2>Five Signs of a Gas Leak in Your Home</h2>
+      <p>
+        Beyond smell and sound, gas leaks leave clues inside your walls, across your yard, and on
+        your utility statement. Watch for these five warning signs, especially when heating
+        appliances run around the clock:
+      </p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Rotten-egg or sulfur odor:</strong> A sharp sulfur smell near gas appliances,
+          basement piping, or your outdoor meter is the most common alert. Never assume a faint odor
+          will clear on its own.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>Hissing sound near a gas line:</strong> A steady hiss or whistle coming from a pipe
+          joint, shutoff valve, or appliance connection points to escaping gas.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Dead vegetation in a strip along a buried line:</strong> Underground gas displaces
+          oxygen in the soil around plant roots. A sudden brown patch or strip of dying grass over
+          your service line, especially during wet Seattle winters when everything else is green,
+          warrants an immediate check. Puget Sound Energy also notes that bubbles rising in standing
+          puddles or dirt blowing from the ground can signal an outdoor leak.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Higher-than-normal gas bills with no usage change:</strong> A slow leak on your
+          side of the gas meter runs 24 hours a day. If your monthly usage spikes without colder
+          weather or new appliances to explain it, a hidden leak could be the cause.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Headaches, dizziness, or nausea inside the home:</strong> Leaking natural gas
+          displaces breathable oxygen in enclosed rooms. The{" "}
+          <a href="https://www.poison.org/articles/natural-gas" rel="noopener noreferrer" target="_blank">
+            National Capital Poison Center
+          </a>{" "}
+          lists headache, dizziness, nausea, fatigue, and confusion among the physical symptoms of
+          natural gas inhalation. If symptoms ease shortly after you step outside and return when
+          you walk back in, treat it as an urgent safety issue.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${GAS_IMG_DIR}/five-signs-of-a-gas-leak.webp`}
+        alt="Five signs of a gas leak in your home: sulfur odor, hissing or whistling pipes, dead plants, unexplained high gas bills, and headaches or dizziness"
+        width={1600}
+        height={900}
+        caption="Five signs of a gas leak, and how urgent each one is."
+      />
+
+      <h2>Natural Gas Leaks vs. Carbon Monoxide</h2>
+      <p>
+        Homeowners often confuse a natural gas leak with carbon monoxide, but they come from
+        different mechanisms and behave differently. Natural gas is unburned fuel escaping from a
+        pipe or valve, and it carries added mercaptan so you can smell it. Carbon monoxide is a
+        toxic byproduct created when a gas appliance burns fuel incompletely or vents improperly,
+        and as Puget Sound Energy notes, carbon monoxide has no added scent at all.
+      </p>
+      <p>
+        Because you cannot smell carbon monoxide, every home with gas appliances should have working
+        carbon monoxide alarms on every level and near sleeping areas, alongside routine appliance
+        upkeep like following a seasonal{" "}
+        <a href="/blog/water-heater-maintenance-checklist-seattle">
+          water heater maintenance checklist
+        </a>
+        .
+      </p>
+
+      <h2>What to Do Immediately If You Suspect a Gas Leak</h2>
+      <p>
+        If you smell sulfur, hear hissing, or feel sudden symptoms indoors, do not stop to hunt for
+        the source. Natural gas is flammable, and a single tiny spark can ignite accumulated fumes.
+        Follow these steps in order:
+      </p>
+      <ol>
+        <li>
+          <strong>Evacuate immediately:</strong> Get every person and pet out of the house right
+          away. Leave the door open behind you if you can do so without delaying your exit.
+        </li>
+        <li>
+          <strong>Avoid every possible ignition source:</strong> Do not flip light switches on or
+          off, unplug appliances, ring doorbells, use a landline phone, light a match, or start a
+          car parked in an attached garage. Any electrical contact can create a spark.
+        </li>
+        <li>
+          <strong>Call your utility or 911 from a safe distance:</strong> Once you are well clear of
+          the building, call Puget Sound Energy's 24/7 emergency line at{" "}
+          <a href="tel:+18882255773">1-888-225-5773</a> or dial 911. PSE dispatches a technician to
+          check the area at no charge.
+        </li>
+        <li>
+          <strong>Wait for official clearance:</strong> Do not re-enter the home or attempt to turn
+          the gas back on yourself until utility responders confirm the building is safe.
+        </li>
+      </ol>
+
+      <h2>What Happens After the Utility Shuts Off the Gas</h2>
+      <p>
+        Your gas utility is responsible for the meter and the main line leading up to it. If their
+        technician confirms a leak on the utility side, they handle that repair. If the leak is on
+        the house side of the meter, inside your walls, crawl space, or appliance branch lines, the
+        utility will shut off your gas for safety and instruct you to hire a licensed plumber.
+      </p>
+      <p>
+        That is when you call for professional{" "}
+        <a href="/services/plumbing/gas-line-repair">gas line repair</a>. A licensed technician
+        locates the exact failure point, repairs or replaces the damaged pipe or shutoff valve to
+        code, performs pressure testing to verify the entire system holds tight, and coordinates any
+        required permits and inspections so the utility can safely restore service.
+      </p>
+      <ArticleFigure
+        src={`${GAS_IMG_DIR}/gas-line-repair-responsibility.webp`}
+        alt="Gas utility responsibility before the meter compared with property owner gas line repair responsibility after the meter, plus the three steps to restore service"
+        width={1600}
+        height={900}
+        caption="The utility handles its side of the meter. The house side needs a licensed plumber."
+      />
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Can a gas leak happen without a rotten-egg smell?</strong>
+        <br />
+        A: Yes. While utilities add mercaptan to natural gas, the odorant can fade when gas travels
+        through soil, concrete, or new piping. A blocked nose or reduced sense of smell can also
+        mask the odor, which is why hissing sounds, unexplained bill spikes, and physical symptoms
+        matter just as much.
+      </p>
+      <p>
+        <strong>Q: Should I turn off my own gas shutoff valve if I smell gas?</strong>
+        <br />
+        A: Do not go searching for a valve inside a building where you smell gas. Evacuate first and
+        let the gas utility or emergency responders shut off the supply from outside once they
+        arrive.
+      </p>
+      <p>
+        <strong>
+          Q: Who do I call first for a gas leak in Seattle, the utility or a plumber?
+        </strong>
+        <br />
+        A: Always leave the building first and call Puget Sound Energy at{" "}
+        <a href="tel:+18882255773">1-888-225-5773</a> or 911 from a safe distance. Once the utility
+        clears the emergency and shuts off the line, call a licensed plumber to repair your home's
+        gas piping and pressure-test the system.
+      </p>
+      <p>
+        <strong>
+          Q: How long does a typical gas line repair take after the utility shuts off service?
+        </strong>
+        <br />
+        A: Timing depends on whether the leak is at an accessible appliance shutoff valve or buried
+        in a crawl space or yard, plus any local permit and pressure-test requirements. A licensed
+        plumber can inspect the line and give you an upfront timeline and quote before work begins.
+      </p>
+
+      <h2>Need Safe, Code-Compliant Gas Line Repair in Greater Seattle?</h2>
+      <p>
+        Once your gas utility has cleared an emergency, or if you want a non-emergency check on an
+        aging gas shutoff valve, appliance hookup, or unexplained usage spike, All Phase Plumbing is
+        ready to help. Our licensed, in-house plumbers handle{" "}
+        <a href="/services/plumbing/gas-line-repair">gas line repair</a>, pressure testing, shutoff
+        valve replacements, and{" "}
+        <a href="/services/plumbing/emergency-plumber">24/7 emergency plumbing</a> across Seattle,
+        Bellevue, Kirkland, Redmond, Renton, Tukwila, Mercer Island, Tacoma, Puyallup, and Auburn in
+        King and Pierce counties, with upfront flat-rate pricing. Call <TrackedPhoneLink /> or{" "}
+        <a href="/contact">request service online</a> to get your home's gas system inspected and
+        repaired safely.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
