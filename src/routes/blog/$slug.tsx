@@ -104,54 +104,57 @@ function StaticArticleView({ article }: { article: StaticArticle }) {
       />
       <ArticleHero article={article} readMinutes={readMinutes} overlap={hasImage} />
 
-      <div className="container mx-auto px-4 max-w-[1240px]">
-        <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14 xl:grid-cols-[minmax(0,1fr)_320px] xl:gap-20">
-          <article
-            ref={articleRef}
-            className={`relative z-10 min-w-0 pb-16 lg:pb-24 ${hasImage ? "-mt-20 lg:-mt-32" : "pt-12"}`}
-          >
-            {article.image && (
-              <div className="article-settle overflow-hidden rounded-2xl lg:rounded-3xl bg-[#1E3A6E] ring-1 ring-black/5 shadow-[0_30px_60px_-24px_rgba(15,34,70,0.55)]">
-                <img
-                  src={article.image}
-                  alt={article.imageAlt ?? article.title}
-                  width={1600}
-                  height={900}
-                  className="w-full aspect-[16/9] object-cover"
-                  fetchPriority="high"
-                  decoding="async"
-                />
-              </div>
-            )}
-
-            <div ref={bodyRef} className={`${PROSE_CLASSES} ${hasImage ? "mt-10 lg:mt-14" : ""}`}>
-              {article.body}
-            </div>
-
-            <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-y border-[#1E3A6E]/10 py-6">
-              <p className="text-[14px] font-bold uppercase tracking-[0.14em] text-[#1E3A6E]">
-                Share this article
-              </p>
-              <ShareButtons url={`${SITE_URL}/blog/${article.slug}`} title={article.title} />
-            </div>
-
-            <AboutBox />
-            <ArticleCtaCard className="mt-10 lg:hidden" />
-          </article>
-
-          <aside
-            className={`relative z-10 hidden lg:block pb-24 ${hasImage ? "-mt-32" : "pt-12"}`}
-            aria-label="Article tools"
-          >
-            <div className="sticky top-[84px] space-y-5">
-              <ArticleCtaCard />
-              {toc.length > 0 && (
-                <div className="rounded-2xl border border-[#1E3A6E]/10 bg-white p-5 shadow-sm">
-                  <TableOfContents items={toc} />
+      {/* Own white surface: the body is navy below lg (styles.css), which hid the text */}
+      <div className="bg-white">
+        <div className="container mx-auto px-4 max-w-[1240px]">
+          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-14 xl:grid-cols-[minmax(0,1fr)_320px] xl:gap-20">
+            <article
+              ref={articleRef}
+              className={`relative z-10 min-w-0 pb-16 lg:pb-24 ${hasImage ? "-mt-20 lg:-mt-32" : "pt-12"}`}
+            >
+              {article.image && (
+                <div className="article-settle overflow-hidden rounded-2xl lg:rounded-3xl bg-[#1E3A6E] ring-1 ring-black/5 shadow-[0_30px_60px_-24px_rgba(15,34,70,0.55)]">
+                  <img
+                    src={article.image}
+                    alt={article.imageAlt ?? article.title}
+                    width={1600}
+                    height={900}
+                    className="w-full aspect-[16/9] object-cover"
+                    fetchPriority="high"
+                    decoding="async"
+                  />
                 </div>
               )}
-            </div>
-          </aside>
+
+              <div ref={bodyRef} className={`${PROSE_CLASSES} ${hasImage ? "mt-10 lg:mt-14" : ""}`}>
+                {article.body}
+              </div>
+
+              <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-y border-[#1E3A6E]/10 py-6">
+                <p className="text-[14px] font-bold uppercase tracking-[0.14em] text-[#1E3A6E]">
+                  Share this article
+                </p>
+                <ShareButtons url={`${SITE_URL}/blog/${article.slug}`} title={article.title} />
+              </div>
+
+              <AboutBox />
+              <ArticleCtaCard className="mt-10 lg:hidden" />
+            </article>
+
+            <aside
+              className={`relative z-10 hidden lg:block pb-24 ${hasImage ? "-mt-32" : "pt-12"}`}
+              aria-label="Article tools"
+            >
+              <div className="sticky top-[84px] space-y-5">
+                <ArticleCtaCard />
+                {toc.length > 0 && (
+                  <div className="rounded-2xl border border-[#1E3A6E]/10 bg-white p-5 shadow-sm">
+                    <TableOfContents items={toc} />
+                  </div>
+                )}
+              </div>
+            </aside>
+          </div>
         </div>
       </div>
 

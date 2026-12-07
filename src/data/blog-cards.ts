@@ -24,6 +24,18 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "signs-of-a-gas-leak-in-your-home",
+    title: "What a Gas Leak Actually Smells and Sounds Like",
+    excerpt:
+      "Rotten eggs, a steady hiss, dead grass, odd bills. The real signs of a gas leak in your home, and what to do first…",
+    date: "December 7, 2026",
+    comments: "No Comments",
+    img: "/images/blog/signs-of-a-gas-leak-in-your-home/gas-leak-cover.webp",
+    thumb: "/images/blog/signs-of-a-gas-leak-in-your-home/gas-leak-thumb.webp",
+    imgAlt: "Residential gas meter with sulfur odor and hissing sound callouts over the Seattle skyline",
+    services: ["/services/plumbing/gas-line-repair", "/services/plumbing/emergency-plumber"],
+  },
+  {
     slug: "is-drain-cleaner-bad-for-pipes-seattle",
     title: "Stop Pouring Drain Cleaner Down Your Pipes: What Your Plumber Wishes You Knew",
     excerpt:
