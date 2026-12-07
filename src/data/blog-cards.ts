@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "is-your-plumber-upselling-you",
+    title: "Is Your Plumber Upselling You? How to Judge Extra Recommendations",
+    excerpt:
+      "Which plumbing recommendations deserve a second look, which are worth the cost, and what to ask before approving extra work…",
+    date: "December 7, 2026",
+    comments: "No Comments",
+    img: "/images/blog/is-your-plumber-upselling-you/plumber-upselling-cover.webp",
+    thumb: "/images/blog/is-your-plumber-upselling-you/plumber-upselling-thumb.webp",
+    imgAlt: "Photo, pressure test, camera footage and failed part to ask for before approving a repair",
+    services: [
+      "/services/plumbing/repiping",
+      "/services/sewer-services",
+      "/services/plumbing/water-filtration",
+    ],
+  },
+  {
     slug: "signs-of-a-gas-leak-in-your-home",
     title: "What a Gas Leak Actually Smells and Sounds Like",
     excerpt:
