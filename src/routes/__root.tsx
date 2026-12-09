@@ -231,7 +231,12 @@ const TAG_LOADER =
   "window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});" +
   `add('https://www.googletagmanager.com/gtm.js?id=${GTM_ID}');` +
   `add('https://www.googletagmanager.com/gtag/js?id=${ADS_ID}');` +
-  "add('https://connect.facebook.net/en_US/fbevents.js');}" +
+  "add('https://connect.facebook.net/en_US/fbevents.js');" +
+  // CallRail JavaScript snippet: external form capture only (this company has
+  // no website number pools, so it never swaps a phone number). Loaded with
+  // the other tags so it stays out of the measured page load; a form submit
+  // always comes after an interaction, so it is live before any submission.
+  "add('https://cdn.callrail.com/companies/328751080/ce5dc2234077028a04e6/12/swap.js');}" +
   "var evts=['pointerdown','keydown','touchstart','wheel','scroll'];" +
   "function onEvt(){evts.forEach(function(e){window.removeEventListener(e,onEvt);});load();}" +
   "evts.forEach(function(e){window.addEventListener(e,onEvt,{passive:true,once:true});});" +
