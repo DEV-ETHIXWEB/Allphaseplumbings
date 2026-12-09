@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "youtube-ai-plumbing-advice-diy-fixes",
+    title: "YouTube and AI Plumbing Advice: Where DIY Fixes Go Wrong",
+    excerpt:
+      "Where online plumbing advice goes wrong, which DIY fixes are reasonable, and the signs it is time to call a plumber…",
+    date: "December 9, 2026",
+    comments: "No Comments",
+    img: "/images/blog/youtube-ai-plumbing-advice-diy-fixes/diy-fix-backfires-cover.webp",
+    thumb: "/images/blog/youtube-ai-plumbing-advice-diy-fixes/diy-fix-backfires-thumb.webp",
+    imgAlt: "Four DIY plumbing fixes that backfire: drain cleaner, overtightening, the wrong water heater instructions and a leak patch",
+    services: [
+      "/services/drain-cleaning",
+      "/services/water-heaters",
+      "/services/emergency-plumber",
+    ],
+  },
+  {
     slug: "is-your-plumber-upselling-you",
     title: "Is Your Plumber Upselling You? How to Judge Extra Recommendations",
     excerpt:
