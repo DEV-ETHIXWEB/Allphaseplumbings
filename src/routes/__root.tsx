@@ -12,6 +12,7 @@ import {
 
 import appCss from "../styles.css?url";
 import { isLandingPath, getPageType } from "@/lib/page-type";
+import { startGoogleCallSwap } from "@/lib/google-call-swap";
 import { trackPageView, trackPhoneClick, trackCtaClick, trackMetaPageView } from "@/lib/analytics";
 
 /* Floating overlay widgets are code-split and mounted after the page is loaded
@@ -425,6 +426,12 @@ function RootComponent() {
      initial pageview (with page_type), so we skip the first run here and only
      track client-side navigations — avoiding a duplicate on first load. */
   const lastTrackedPath = useRef<string | null>(null);
+
+  // Google Ads website call tracking (ad visitors only, see google-call-swap.ts).
+  useEffect(() => {
+    startGoogleCallSwap();
+  }, []);
+
   useEffect(() => {
     const path = location.pathname;
     if (lastTrackedPath.current === null) {
@@ -439,8 +446,9 @@ function RootComponent() {
   }, [location.pathname]);
 
   /* One delegated listener covers every phone link and CTA button site-wide —
-     no per-element tags. Phone clicks are suppressed on landing pages (CallRail
-     dynamic numbers already attribute those calls). CTA clicks fire for any
+     no per-element tags. Phone clicks are tracked on every page, landing pages
+     included, so GA4 can split call taps by source (SEO, ads, direct, GBP).
+     CTA clicks fire for any
      element carrying a data-gtm-cta id. Capture phase so it runs before the
      tel: / anchor navigation. */
   useEffect(() => {
@@ -455,7 +463,7 @@ function RootComponent() {
       if (!target?.closest) return;
 
       const tel = target.closest('a[href^="tel:"]') as HTMLAnchorElement | null;
-      if (tel && getPageType(window.location.pathname) !== "landing") {
+      if (tel) {
         trackPhoneClick({
           phone: (tel.getAttribute("href") || "").replace(/^tel:/, ""),
           link_location: sectionOf(tel),
