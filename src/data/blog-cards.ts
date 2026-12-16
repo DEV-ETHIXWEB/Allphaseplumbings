@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "do-i-need-a-sump-pump-seattle",
+    title: "Does Your Seattle Home Need a Sump Pump?",
+    excerpt:
+      "How to tell groundwater from a plumbing leak, what a sump pump costs, and how to test the one you already have…",
+    date: "December 16, 2026",
+    comments: "No Comments",
+    img: "/images/blog/do-i-need-a-sump-pump-seattle/sump-pump-cover.webp",
+    thumb: "/images/blog/do-i-need-a-sump-pump-seattle/sump-pump-thumb.webp",
+    imgAlt: "Sump pump basin cutaway with the check valve and pump labeled, over a Seattle skyline",
+    services: [
+      "/services/plumbing/sump-pumps",
+      "/services/plumbing/leak-detection",
+      "/services/plumbing/emergency-plumber",
+    ],
+  },
+  {
     slug: "youtube-ai-plumbing-advice-diy-fixes",
     title: "YouTube and AI Plumbing Advice: Where DIY Fixes Go Wrong",
     excerpt:

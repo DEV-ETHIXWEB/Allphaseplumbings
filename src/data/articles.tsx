@@ -3149,6 +3149,239 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const SUMP_IMG_DIR = "/images/blog/do-i-need-a-sump-pump-seattle";
+
+STATIC_ARTICLES.push({
+  slug: "do-i-need-a-sump-pump-seattle",
+  title: "Does Your Seattle Home Need a Sump Pump?",
+  metaTitle: "Do I Need a Sump Pump? A Seattle Homeowner's Guide",
+  description:
+    "Wet basement or crawl space after heavy rain? Learn whether your Seattle home needs a sump pump, what it costs, and how to test the pump you already have.",
+  date: "December 16, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${SUMP_IMG_DIR}/sump-pump-cover.webp`,
+  imageAlt:
+    "Sump pump basin cutaway with the check valve and pump labeled, over a Seattle skyline, explaining that basement water is usually groundwater and not a broken pipe",
+  ogImage: `${SUMP_IMG_DIR}/sump-pump-og.jpg`,
+  body: (
+    <>
+      <p>
+        You go down to check the laundry after three days of hard rain and the floor is damp. Not
+        flooded, just wet in a way it should not be. Or you lift the crawl space hatch and find water
+        on the vapor barrier.
+      </p>
+      <p>
+        That is usually groundwater pushing in from the soil around your foundation, not a broken
+        pipe. It is also the exact moment most people start asking do I need a sump pump. Here is a
+        straight answer for homes around Seattle.
+      </p>
+
+      <h2>What a Sump Pump Actually Does</h2>
+      <p>
+        A sump pump is not a drain. It is a pump that sits in a pit, called a basin, dug into the
+        lowest point of a basement or crawl space.
+      </p>
+      <p>
+        Groundwater around your foundation drains into that basin instead of across your floor. When
+        the water rises high enough, a float switch lifts and the pump kicks on. It pushes the water
+        out through a discharge pipe and away from the house, then shuts off when the level drops.
+      </p>
+      <p>
+        One part people never hear about matters just as much. A check valve in that discharge pipe
+        stops the water you just pumped out from running straight back down into the pit. A{" "}
+        <a href="/services/plumbing/sump-pumps">sump pump install</a> from All Phase Plumbing
+        includes the primary pump, that check valve, the discharge plumbing and the outdoor
+        termination, plus a new basin if the space needs one.
+      </p>
+      <ArticleFigure
+        src={`${SUMP_IMG_DIR}/sump-pump-how-it-works.webp`}
+        alt="Labeled cross-section showing how a sump pump works, with groundwater draining into the basin, the float switch, the pump, and the check valve on the discharge pipe"
+        width={1600}
+        height={900}
+        caption="The pump only runs when the float says the water is high enough."
+      />
+
+      <h2>Do I Need a Sump Pump, or Is This a One-Off?</h2>
+      <p>
+        Timing is the clearest signal. Water that shows up after a storm and dries out a week later
+        is groundwater. Water that shows up when someone runs a shower or a washing machine is
+        plumbing. Two different problems, two different fixes.
+      </p>
+      <ArticleFigure
+        src={`${SUMP_IMG_DIR}/groundwater-vs-plumbing-leak.webp`}
+        alt="Side by side comparison showing that water arriving with the weather is groundwater a sump pump can fix, while water arriving when you use water inside is a plumbing leak"
+        width={1456}
+        height={819}
+        caption="When the water shows up tells you which one you have."
+      />
+      <p>Signs your home is a real candidate for a sump pump:</p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Water arrives with the weather.</strong> It appears a day or two into a long rain
+          stretch and has nothing to do with how much water you used inside.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>There is already a pit and nothing in it.</strong> Plenty of older homes have a
+          basin that was never fitted with a pump, or the pump died and was pulled out.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>The crawl space stays musty all winter.</strong> A damp smell that never clears
+          usually means standing water underneath.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Your lot slopes toward the house.</strong> Ground running downhill into your
+          foundation sends water the one direction you do not want it going.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Water has come in more than once.</strong> A single wet patch after a record storm
+          is bad luck. Twice in the same winter is a pattern.
+        </li>
+      </ul>
+      <p>
+        None of this is rare here. The{" "}
+        <a
+          href="https://www.weather.gov/media/wrh/online_publications/TMs/TM-257.pdf"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          National Weather Service
+        </a>{" "}
+        puts the Seattle rainy season at October through March, and November and December are the
+        wettest stretch of it. In an average November alone, Sea-Tac records{" "}
+        <a
+          href="https://www.weather.gov/media/sew/events_page/Nov%202006%20wettest%20month.pdf"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          measurable rain on 18 of the month's 30 days
+        </a>
+        . That is a long run of wet ground pressing on your foundation.
+      </p>
+
+      <h2>What Sump Pump Installation Costs in Seattle</h2>
+      <p>
+        There is no single number here, because the work changes depending on whether a basin
+        already exists.
+      </p>
+      <p>
+        Nationally,{" "}
+        <a
+          href="https://www.homeadvisor.com/cost/plumbing/install-a-sump-pump/"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          HomeAdvisor's 2026 cost data
+        </a>{" "}
+        puts the cost of putting in a sump pump at roughly $1,350 on average, with most homeowners
+        landing between about $650 and $2,100. Swapping a failed pump into an existing pit is the
+        cheaper end. Cutting a new basin into concrete, running fresh discharge pipe and adding a
+        battery backup sits at the top.
+      </p>
+      <p>
+        Treat those as market numbers rather than a quote. All Phase gives a flat-rate price before
+        any work starts, so you see the real figure for your home first.
+      </p>
+
+      <h2>Already Have a Pump? Test It Before the Next Storm</h2>
+      <p>
+        This is the part that quietly costs people a basement. A sump pump can sit unused for months
+        and fail without a sound, and you find out during the storm you needed it for.
+      </p>
+      <ArticleFigure
+        src={`${SUMP_IMG_DIR}/sump-pump-pre-storm-checklist.webp`}
+        alt="Five point sump pump test checklist covering the bucket test twice a year, a discharge line ending at least 10 feet from the foundation, a pump that never stops, pump age of 7 to 10 years, and a battery backup"
+        width={1600}
+        height={900}
+        caption="A pump can sit unused for months and fail without making a sound."
+      />
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Pour a bucket of water into the pit.</strong> The float should lift and the pump
+          should turn on within a second or two. All Phase recommends this twice a year.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>Check where the water goes.</strong> Discharge should end at least 10 feet from the
+          foundation, ideally into a yard drain or storm connection, which is what code calls for. A
+          pipe dumping beside the wall just sends the same water back for another lap.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Listen for a pump that never stops.</strong> Constant cycling burns out a motor
+          early, usually from a stuck float, a failed check valve, or groundwater finding a new way
+          in.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Count the years.</strong> Most sump pumps last 7 to 10 years, and past that a sump
+          pump replacement usually costs less than repeated repairs.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Think about a backup.</strong> Windstorms here knock out power at the same time
+          they dump rain, the worst possible moment for a pump to go quiet. A battery backup pump
+          runs on its own power if the main one loses it.
+        </li>
+      </ul>
+
+      <h2>When the Water Is Not a Sump Pump Problem at All</h2>
+      <p>Two situations look identical from the top of the stairs but need something else.</p>
+      <p>
+        If water comes up through a floor drain, a shower pan or a toilet during heavy rain, that is
+        a sewer issue, not groundwater. Our guide on{" "}
+        <a href="/blog/sewer-backup-after-rain-seattle">why drains back up every time it rains</a>{" "}
+        walks through what causes it.
+      </p>
+      <p>
+        If the wet spot shows up in dry weather, stays in one place, or comes with a water bill that
+        jumped for no reason, you are looking for a leak. That is a job for{" "}
+        <a href="/services/plumbing/leak-detection">leak detection</a>, where acoustic equipment and
+        thermal imaging find the source before anyone opens a wall.
+      </p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Can a sump pump be added to a house that never had one?</strong>
+        <br />
+        A: Yes. If a basement or crawl space keeps having a water problem, a basin can be cut in.
+        The location gets decided during a site visit, since it has to be the actual low point.
+      </p>
+      <p>
+        <strong>Q: Does a crawl space need a sump pump, or only a basement?</strong>
+        <br />
+        A: A crawl space can need one just as much. It holds water just as well as a basement does,
+        and because nobody goes down there often, the problem runs longer before anyone notices.
+      </p>
+      <p>
+        <strong>Q: My pump runs constantly. Is that bad?</strong>
+        <br />
+        A: Yes, and it is worth looking at soon. Running non-stop wears out the motor much faster
+        than normal use. It usually means a stuck float, a failed check valve, or groundwater
+        finding a new path.
+      </p>
+      <p>
+        <strong>Q: Do I really need a battery backup in Seattle?</strong>
+        <br />
+        A: It is worth it here. Outages tend to arrive with the same storms that fill your pit, so
+        the backup covers the exact hours the main pump cannot.
+      </p>
+
+      <h2>Get a Straight Answer About Your Basement or Crawl Space</h2>
+      <p>
+        If water keeps turning up after a storm, you do not have to guess whether a pump is the fix.
+        All Phase Plumbing has worked on Greater Seattle homes since 1989 and can find where the
+        water is coming from and quote a flat rate before anything starts. We cover Tukwila,
+        Seattle, Renton, Kent, Auburn, Federal Way, Bellevue, Tacoma and the rest of the Greater
+        Seattle area.
+      </p>
+      <p>
+        Call <TrackedPhoneLink /> to{" "}
+        <a href="/services/plumbing/sump-pumps">book sump pump service</a>, or reach us any hour
+        through our <a href="/services/plumbing/emergency-plumber">emergency plumber</a> line if
+        water is coming in right now.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
