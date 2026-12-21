@@ -3382,6 +3382,271 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const TOILET_IMG_DIR = "/images/blog/running-toilet-repair-cost-seattle";
+
+STATIC_ARTICLES.push({
+  slug: "running-toilet-repair-cost-seattle",
+  title: "What Running Toilet Repair Costs, and What Waiting Costs",
+  metaTitle: "Running Toilet Repair Cost in Seattle: What Waiting Costs",
+  description:
+    "A running toilet can quietly add about $50 a month to a Seattle water bill. Here is what running toilet repair costs and how to test yours in 10 minutes.",
+  date: "December 21, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${TOILET_IMG_DIR}/running-toilet-repair-cost-seattle-cover.webp`,
+  imageAlt:
+    "A running toilet tank with the flapper highlighted over a Seattle skyline, showing that a running toilet is water leaving the tank and going down the drain",
+  ogImage: `${TOILET_IMG_DIR}/running-toilet-repair-cost-seattle-og.jpg`,
+  body: (
+    <>
+      <p>
+        You hear it at 2am. The tank hisses, goes quiet, then starts again 20 minutes later even
+        though nobody flushed. After a week you stop hearing it.
+      </p>
+      <p>
+        That sound is clean water leaving the tank and going down the drain, and it will not stop
+        until somebody opens the lid. Running toilet repair cost is small next to what a slow leak
+        adds to a winter water bill, so this is worth dealing with now rather than in spring.
+      </p>
+
+      <h2>Why a Running Toilet Never Fixes Itself</h2>
+      <p>
+        A toilet tank is simple. A rubber seal called the flapper sits over the hole at the bottom.
+        Flushing lifts it, the tank empties into the bowl, then the flapper drops back and seals. A
+        fill valve refills to a set line, then shuts off.
+      </p>
+      <p>
+        A toilet runs when one of those 3 parts stops doing its job. All Phase Plumbing's{" "}
+        <a href="/services/plumbing/toilets">toilet repair</a> page names the same 3 causes our
+        technicians see most often.
+      </p>
+      <p>Where the water goes:</p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>A worn flapper.</strong> The rubber warps or hardens with age and stops sealing.
+          Water seeps into the bowl, the level drops, and the fill valve switches on to top it up.
+          That is the phantom flush you hear at night.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>A fill valve that will not shut off.</strong> Instead of stopping at the fill
+          line, it keeps feeding water in. The excess pours down the overflow tube in a steady
+          trickle, which is the hissing version of the problem.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>A chain at the wrong length.</strong> Too long and it gets pinched under the
+          flapper. Too short and it holds the flapper open. Either way the seal never closes.
+        </li>
+      </ul>
+      <p>
+        Age is usually behind it. The EPA's{" "}
+        <a
+          href="https://www.epa.gov/watersense/fix-leak-week"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          Fix a Leak Week
+        </a>{" "}
+        guidance says flappers should be checked periodically and replaced at least every 5 years.
+        It is not a part most people think about.
+      </p>
+      <ArticleFigure
+        src={`${TOILET_IMG_DIR}/running-toilet-flapper-fill-valve-diagram.webp`}
+        alt="Labeled cross-section of a toilet tank showing the fill valve, overflow tube, lever and chain, and flapper, the parts behind a running toilet"
+        width={1456}
+        height={819}
+        caption="A toilet runs when the flapper, the fill valve or the chain stops doing its job."
+      />
+
+      <h2>What a Running Toilet Costs on a Seattle Water Bill</h2>
+      <p>
+        All Phase's toilet page puts it plainly: a slow refill leak can waste hundreds of gallons a
+        month. The EPA reports that 9 percent of homes have leaks wasting 50 gallons or more every
+        day, and that{" "}
+        <a
+          href="https://www.epa.gov/watersense/residential-toilets"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          toilets
+        </a>{" "}
+        are often the culprit.
+      </p>
+      <p>
+        Put that on a Seattle bill. 50 gallons a day is about 1,500 gallons a month. Seattle Public
+        Utilities bills by the CCF, and 1 CCF is 748 gallons, so that is roughly 2 extra CCF a
+        month.
+      </p>
+      <p>
+        At the 2026{" "}
+        <a
+          href="https://www.seattle.gov/utilities/your-services/accounts-and-payments/rates/water/residential-water-rates"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          off-peak residential water rate
+        </a>{" "}
+        of $5.82 per CCF inside Seattle, which applies from September 16 to May 15, that alone is
+        modest. The sting is the sewer side. Seattle bills{" "}
+        <a
+          href="https://www.seattle.gov/utilities/your-services/accounts-and-payments/rates/sewer"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          sewer
+        </a>{" "}
+        per CCF as well, at $20.18 in 2026, about 3.5 times the water rate, so the same leak is
+        billed on water and sewer. Together that is about $26 per CCF, or roughly $52 a month.
+      </p>
+      <p>
+        There is another cost most people never see coming. Seattle sets single family sewer
+        charges from actual water use between November 1 and April 30, then uses that winter
+        average to bill sewer from May through October. A toilet running through December does not
+        only cost you this month. It raises the number that bills you all next summer.
+      </p>
+      <p>
+        Those rates are Seattle Public Utilities figures. Tacoma, Kent, Renton and the rest of the
+        area have their own utilities and rates, so your number will differ. The mechanism does
+        not.
+      </p>
+      <ArticleFigure
+        src={`${TOILET_IMG_DIR}/running-toilet-water-bill-cost-seattle.webp`}
+        alt="Cost breakdown showing a 50 gallon a day toilet leak becoming 1,500 gallons a month, about 2 CCF, and roughly $50 a month on a Seattle water and sewer bill"
+        width={1456}
+        height={819}
+        caption="A leak that starts in December is still on the bill in August."
+      />
+
+      <h2>What Running Toilet Repair Costs</h2>
+      <p>
+        This is one of the cheaper jobs in the house. Angi's 2026 cost data puts{" "}
+        <a
+          href="https://www.angi.com/articles/how-much-should-toilet-repairs-cost.htm"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          toilet repair
+        </a>{" "}
+        at $271 on average nationally, with most homeowners between $150 and $391. For a running
+        toilet, the same data gives $100 to $400 depending on which part failed.
+      </p>
+      <p>
+        The parts are not what you are paying for. A flapper or fill valve is cheap. Most of the
+        cost is the visit and doing it properly, including checking whether the valve seat
+        underneath is pitted. A new flapper on a pitted seat will leak again.
+      </p>
+      <p>
+        Treat those as market numbers rather than a quote. All Phase gives a flat rate price before
+        any work starts and backs the repair with a written warranty. Same day service is available
+        on weekdays when you book before 2pm.
+      </p>
+
+      <h2>How to Test Your Toilet in 10 Minutes</h2>
+      <p>A leaking toilet is often silent. These checks find one before the bill does.</p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Do the food coloring test.</strong> Put a few drops of food coloring in the tank
+          and do not flush. If any color has reached the bowl after 10 minutes, the flapper is
+          leaking. Flush right after so the dye does not stain the tank.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>Check your meter before and after.</strong> Note the reading, use no water for 2
+          hours, then read it again. If it moved at all, something is leaking.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Listen for a refill nobody caused.</strong> A tank that tops itself up when the
+          house is quiet is leaking past the flapper, even if nothing shows in the bowl.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Look down the overflow tube.</strong> If water is trickling into it, the fill
+          valve is not shutting off and the tank level is too high.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Check the flapper's age.</strong> If it is more than 5 years old, or feels stiff
+          or slimy, it is at the end of its life.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${TOILET_IMG_DIR}/how-to-test-a-running-toilet-checklist.webp`}
+        alt="A 5 step checklist for testing a running toilet, covering the food coloring test, a 2 hour meter reading, listening for refills, the overflow tube, and flapper age"
+        width={1456}
+        height={819}
+        caption="Most toilet leaks are silent, which is why they run for months."
+      />
+
+      <h2>When Repairing Stops Being the Right Call</h2>
+      <p>
+        Replacing a worn part is the right answer for most running toilets. A few cases are not
+        worth repairing.
+      </p>
+      <p>
+        A cracked tank or bowl cannot be patched, and a toilet that has needed 2 or more repairs in
+        a year is telling you something. Age is the other case. A toilet made before 1994 predates
+        today's{" "}
+        <a
+          href="https://www.epa.gov/watersense/residential-toilets"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          federal standard
+        </a>{" "}
+        of 1.6 gallons per flush, and the oldest models use as much as 6 gallons, so a replacement
+        pays part of its way. A standard{" "}
+        <a href="/services/plumbing/toilet-installation">toilet replacement</a> takes 60 to 90
+        minutes, or 2 to 3 hours for a wall hung or smart model.
+      </p>
+      <p>
+        Also worth ruling out. If your bill jumped but every toilet tests clean, the water is going
+        elsewhere. Our guide to the{" "}
+        <a href="/blog/signs-hidden-water-leak">signs of a hidden water leak</a> covers what to
+        check, and <a href="/services/plumbing/leak-detection">leak detection</a> finds the source
+        with acoustic equipment and thermal imaging before anyone opens a wall.
+      </p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: How do I know my toilet is leaking if I cannot hear anything?</strong>
+        <br />
+        A: Use the food coloring test. Most toilet leaks are silent, and dye in the tank will show
+        a leaking flapper after 10 minutes even when the toilet sounds normal.
+      </p>
+      <p>
+        <strong>Q: Can I just replace the flapper myself?</strong>
+        <br />
+        A: Often, yes, and it is a cheap part. If the new flapper still leaks, the valve seat it
+        sits against is usually pitted or scaled, and that needs more than a swap.
+      </p>
+      <p>
+        <strong>Q: Does a running toilet raise my sewer bill as well as my water bill?</strong>
+        <br />
+        A: In Seattle, yes. Sewer is billed per CCF of water used, and single family charges for
+        May through October are set from November to April use, so a winter leak follows you into
+        summer.
+      </p>
+      <p>
+        <strong>Q: How long does a running toilet repair take?</strong>
+        <br />
+        A: Most are a short visit. Book before 2pm on a weekday and it can usually be done the same
+        day.
+      </p>
+
+      <h2>Stop Paying for Water You Are Not Using</h2>
+      <p>
+        If a toilet has been running for weeks, the repair is cheaper than another 2 months of
+        inflated bills. All Phase Plumbing has served Greater Seattle homes since 1989 and quotes a
+        flat rate before work starts. We cover Tukwila, Seattle, Renton, Kent, Auburn, Federal Way,
+        Bellevue, Tacoma and the rest of the Greater Seattle area.
+      </p>
+      <p>
+        Call <TrackedPhoneLink /> to book{" "}
+        <a href="/services/plumbing/toilets">toilet repair</a>, or reach us any hour through our{" "}
+        <a href="/services/plumbing/emergency-plumber">emergency plumber</a> line if water is
+        overflowing right now.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }

@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "running-toilet-repair-cost-seattle",
+    title: "What Running Toilet Repair Costs, and What Waiting Costs",
+    excerpt:
+      "Why a running toilet never fixes itself, what it adds to a Seattle water and sewer bill, and how to test yours in 10 minutes…",
+    date: "December 21, 2026",
+    comments: "No Comments",
+    img: "/images/blog/running-toilet-repair-cost-seattle/running-toilet-repair-cost-seattle-cover.webp",
+    thumb: "/images/blog/running-toilet-repair-cost-seattle/running-toilet-repair-cost-seattle-thumb.webp",
+    imgAlt: "A running toilet tank with the flapper highlighted over a Seattle skyline",
+    services: [
+      "/services/plumbing/toilets",
+      "/services/plumbing/toilet-installation",
+      "/services/plumbing/leak-detection",
+    ],
+  },
+  {
     slug: "do-i-need-a-sump-pump-seattle",
     title: "Does Your Seattle Home Need a Sump Pump?",
     excerpt:
