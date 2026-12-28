@@ -24,6 +24,22 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "kitchen-sink-clog-vs-main-line-clog",
+    title: "Kitchen Sink Clog vs Main Line Clog: How to Tell",
+    excerpt:
+      "Your other drains can tell you whether the clog is in the kitchen sink or the main line. Here are 4 quick checks and what each one costs to clear…",
+    date: "December 28, 2026",
+    comments: "No Comments",
+    img: "/images/blog/kitchen-sink-clog-vs-main-line-clog/kitchen-sink-clog-vs-main-line-clog-cover.webp",
+    thumb: "/images/blog/kitchen-sink-clog-vs-main-line-clog/kitchen-sink-clog-vs-main-line-clog-thumb.webp",
+    imgAlt: "A kitchen sink with 2 possible clogs marked, one in the trap and one in the main line",
+    services: [
+      "/services/plumbing/clogged-drain-repair",
+      "/services/drain-cleaning",
+      "/services/sewer-services",
+    ],
+  },
+  {
     slug: "running-toilet-repair-cost-seattle",
     title: "What Running Toilet Repair Costs, and What Waiting Costs",
     excerpt:
