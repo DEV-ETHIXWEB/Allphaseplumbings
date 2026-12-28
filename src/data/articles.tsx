@@ -3647,6 +3647,273 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const SINK_IMG_DIR = "/images/blog/kitchen-sink-clog-vs-main-line-clog";
+
+const ext = { rel: "noopener noreferrer", target: "_blank" } as const;
+
+STATIC_ARTICLES.push({
+  slug: "kitchen-sink-clog-vs-main-line-clog",
+  title: "Kitchen Sink Clog vs Main Line Clog: How to Tell",
+  description:
+    "Kitchen sink clog vs main line clog: check your other drains and you can tell. See 4 quick checks, what each one costs to clear and when to call a plumber.",
+  date: "December 28, 2026",
+  category: "Drains & Sewer",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${SINK_IMG_DIR}/kitchen-sink-clog-vs-main-line-clog-cover.webp`,
+  imageAlt:
+    "Kitchen sink full of water with 2 possible clogs marked, one in the trap and one in the main line, over a Seattle skyline, for a post on kitchen sink clog vs main line clog",
+  ogImage: `${SINK_IMG_DIR}/kitchen-sink-clog-vs-main-line-clog-og.jpg`,
+  body: (
+    <>
+      <p>
+        The holiday dishes are finally done and the kitchen sink is holding 2 inches of cloudy
+        water. You have plunged it twice. Now you are wondering whether the trouble stops at the
+        sink or runs all the way out to the street.
+      </p>
+      <p>
+        Kitchen sink clog vs main line clog sounds like a question only a plumber can answer. Often
+        your other drains will answer it for you. Here is how to read them and what to do about
+        each one.
+      </p>
+
+      <h2>Why Your Other Drains Give It Away</h2>
+      <p>
+        Every drain in the house joins the same set of pipes. Under the kitchen sink is the trap,
+        the U-shaped bend that holds a little water. Past the trap, the pipe joins a branch line in
+        the wall or under the floor. The branch lines feed the main line, the single pipe that
+        carries everything out of the house.
+      </p>
+      <p>
+        A clog only holds back the drains behind it. Block the trap and just the sink suffers.
+        Block a branch line and the fixtures sharing it slow down together. Block the main line and
+        nothing in the house has anywhere to go.
+      </p>
+      <ArticleFigure
+        src={`${SINK_IMG_DIR}/where-a-drain-clog-sits-trap-branch-main-line.webp`}
+        alt="House cross-section showing 3 places a drain clog can sit: the kitchen sink trap, the branch line shared with a nearby fixture, and the main line to the street"
+        width={1456}
+        height={819}
+        caption="The farther out the clog sits, the more drains it takes with it."
+      />
+
+      <h2>Signs of a Kitchen Sink Clog and a Main Line Clog</h2>
+      <p>
+        HomeTips sorts clogs by{" "}
+        <a href="https://www.hometips.com/repair-care/diagnose-drain-clog.html" {...ext}>
+          how many fixtures are affected
+        </a>
+        , which is the simplest way to think about it.
+      </p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Only the kitchen sink is slow.</strong> Toilets flush and showers drain as
+          normal. The clog is local, in the trap or the pipe close to it.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>The sink and something near it.</strong> The sink backs up when the washing
+          machine empties, but the bathrooms are fine. In some homes the kitchen and laundry share
+          a branch line, and that shared stretch is where the clog sits.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Drains in different parts of the house.</strong> When the toilet, the tub and the
+          kitchen sink all slow down together, the main line is the likely problem.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Water comes up where you did not use any.</strong> If you flush a toilet and
+          water rises in the tub, look to the main line.
+        </li>
+      </ul>
+      <p>
+        The dishwasher fools people. Dirty water in the sink after it runs does not count as a
+        second drain. A dishwasher{" "}
+        <a
+          href="https://www.thisoldhouse.com/kitchens/how-to-install-the-plumbing-for-a-kitchen-sink"
+          {...ext}
+        >
+          empties through the sink drain or the disposal
+        </a>
+        , so that still points to the kitchen.
+      </p>
+      <p>
+        If the backups only show up in heavy rain, that is a different pattern. Our guide on{" "}
+        <a href="/blog/sewer-backup-after-rain-seattle">why drains back up every time it rains</a>{" "}
+        covers it.
+      </p>
+
+      <h2>Check It Yourself in 4 Quick Steps</h2>
+      <p>
+        If water is already standing in a tub, shower or floor drain, skip this part. You have your
+        answer, and more water will only add to the backup.
+      </p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Look at the lowest drain first.</strong> That could be a basement floor drain, a
+          laundry sink or a ground floor shower. Wastewater moves by gravity, so{" "}
+          <a href="https://www.thisoldhouse.com/plumbing/what-to-do-when-your-sewer-backs-up" {...ext}>
+            sewer backups usually show up at the lowest fixtures
+          </a>
+          .
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>Run a bathroom sink for 30 seconds.</strong> Pick one far from the kitchen. If it
+          drains normally, that is a good sign for the main line.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Flush 1 toilet, once.</strong> Watch the nearest tub or shower. Rising water
+          points to the main line. Gurgling on its own can also come from a branch line or a vent,
+          so treat it as a reason to look further.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Run the kitchen tap last.</strong> If only the sink backs up, the clog is on the
+          kitchen side.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${SINK_IMG_DIR}/how-to-check-for-a-main-line-clog.webp`}
+        alt="A 4 step check for a main line clog: look at the lowest drain, run a bathroom sink for 30 seconds, flush 1 toilet once, then run the kitchen tap last"
+        width={1456}
+        height={819}
+        caption="Water already standing in a tub, shower or floor drain? Skip the test."
+      />
+      <p>
+        A sink that clears and then clogs again is telling you something too. Our{" "}
+        <a href="/services/plumbing/clogged-drain-repair">clogged drain repair</a> page puts repeat
+        clogs down to buildup on the pipe walls, a partly collapsed pipe or a main line problem.
+      </p>
+
+      <h2>What to Do if It Is Only the Kitchen Sink</h2>
+      <p>
+        Grease is a common cause. The City of Seattle says{" "}
+        <a
+          href="https://www.seattle.gov/utilities/protecting-our-environment/sustainability-tips/fats-oils-and-grease-%28fog%29"
+          {...ext}
+        >
+          cooking grease rinsed down the drain
+        </a>{" "}
+        hardens, sticks to the pipe and builds up over time.
+      </p>
+      <p>
+        Start with a plunger.{" "}
+        <a
+          href="https://www.homedepot.com/c/ah/how-to-unclog-a-kitchen-sink/9ba683603be9fa5395fab90b9840228"
+          {...ext}
+        >
+          Clamp the dishwasher hose
+        </a>{" "}
+        first so dirty water does not get pushed into the machine. On a double sink, plug the other
+        bowl. If that fails, put a bucket under the trap, take it off and clean it out.
+      </p>
+      <p>
+        Leave the drain cleaner on the shelf. We have written about{" "}
+        <a href="/blog/is-drain-cleaner-bad-for-pipes-seattle">what drain cleaner does to pipes</a>{" "}
+        and why the clog is often still there afterward.
+      </p>
+
+      <h2>What to Do if It Is the Main Line</h2>
+      <p>
+        Stop running water everywhere, including the dishwasher and washing machine. Keep children
+        and pets away from anything that has come up. If water has reached outlets or wiring, stay
+        out of that room. A plunger will not reach this one.
+      </p>
+      <p>
+        In Seattle the pipe from your house to the public sewer is called a side sewer, and{" "}
+        <a href="https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers" {...ext}>
+          it belongs to the property owner
+        </a>
+        . That is why the city's own{" "}
+        <a
+          href="https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/backups"
+          {...ext}
+        >
+          backup steps
+        </a>{" "}
+        send you to a plumber before the utility. If the plumber thinks the blockage is in the
+        public main, Seattle Public Utilities takes the report at (206) 386-1800. Outside Seattle,
+        check with your own sewer utility.
+      </p>
+      <p>
+        The city's{" "}
+        <a
+          href="https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/TroubleshootingYourSewerProblem.pdf"
+          {...ext}
+        >
+          sewer troubleshooting guide
+        </a>{" "}
+        lists tree roots, cooking grease and flushed items other than toilet paper as common
+        causes. If you have big trees near the line, read up on{" "}
+        <a href="/blog/preventing-tree-root-damage-sewer-lines">
+          tree root damage in Seattle sewer lines
+        </a>
+        . A <a href="/services/sewer-services">sewer camera inspection</a> shows whether you are
+        dealing with roots, buildup or a broken pipe.
+      </p>
+
+      <h2>What Each One Costs to Clear</h2>
+      <p>
+        HomeGuide's December 2025{" "}
+        <a href="https://homeguide.com/costs/drain-cleaning-cost" {...ext}>
+          drain cleaning prices
+        </a>{" "}
+        put clearing a kitchen sink clog at $100 to $220 and a main line clog at $175 to $800.
+      </p>
+      <p>
+        Those are national prices for clearing a clog. Fixing a broken pipe is a separate job.
+        Treat them as market numbers rather than a quote. All Phase gives you a flat rate price
+        before any work starts.
+      </p>
+      <ArticleFigure
+        src={`${SINK_IMG_DIR}/kitchen-sink-clog-vs-main-line-clog-cost.webp`}
+        alt="Side by side comparison: a kitchen sink clog costs $100 to $220 to clear and starts with a plunger, while a main line clog costs $175 to $800 to clear and starts with stopping all water"
+        width={1456}
+        height={819}
+        caption="Market prices for clearing a clog, not a quote and not a pipe repair."
+      />
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Why does my kitchen sink back up when the washing machine drains?</strong>
+        <br />
+        A: They may share a branch line. If the bathrooms drain normally, the clog is probably in
+        that shared pipe rather than the main line.
+      </p>
+      <p>
+        <strong>Q: Can grease from the kitchen clog the main line?</strong>
+        <br />
+        A: Yes. Grease that gets past the sink can build up farther along, and Seattle lists it as
+        a common cause of side sewer trouble.
+      </p>
+      <p>
+        <strong>Q: Will drain cleaner clear a main line clog?</strong>
+        <br />
+        A: Do not count on it. Store-bought chemicals rarely clear the full clog, they can damage
+        older metal pipes and they make the job more hazardous for whoever opens the line next.
+      </p>
+      <p>
+        <strong>Q: Is a main line clog an emergency?</strong>
+        <br />
+        A: If sewage is coming up into a sink, tub or floor drain, yes. Stop using water and call
+        right away.
+      </p>
+
+      <h2>Still Not Sure Which Clog You Have?</h2>
+      <p>
+        Tell us which drains are slow when you call. All Phase Plumbing checks which fixtures are
+        affected and runs a camera if it is needed, so you are not paying to guess. We have served
+        Greater Seattle homes since 1989 and cover Tukwila, Seattle, Renton, Kent, Auburn, Federal
+        Way, Bellevue, Tacoma and the rest of the Greater Seattle area.
+      </p>
+      <p>
+        Call <TrackedPhoneLink /> to book{" "}
+        <a href="/services/plumbing/clogged-drain-repair">clogged drain repair</a> or main line{" "}
+        <a href="/services/drain-cleaning">drain cleaning</a>. Same day service is available on
+        weekdays when you book before 2pm. If sewage is coming up right now, our{" "}
+        <a href="/services/plumbing/emergency-plumber">emergency plumber</a> line is open 24/7.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
