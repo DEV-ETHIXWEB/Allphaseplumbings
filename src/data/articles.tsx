@@ -3914,6 +3914,304 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const FAUCET_IMG_DIR = "/images/blog/faucet-installation-cost-seattle";
+
+STATIC_ARTICLES.push({
+  slug: "faucet-installation-cost-seattle",
+  title: "Faucet Installation Cost in Seattle: What You Really Pay",
+  description:
+    "Wondering what faucet installation costs in Seattle? See what changes the final price, how long the job takes and when extra work is added. No jargon.",
+  date: "December 29, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${FAUCET_IMG_DIR}/faucet-installation-cost-seattle-cover.webp`,
+  imageAlt:
+    "Kitchen faucet with a price tag hanging from the spout over a Seattle skyline, for a post on faucet installation cost in Seattle.",
+  ogImage: `${FAUCET_IMG_DIR}/faucet-installation-cost-seattle-og.jpg`,
+  body: (
+    <>
+      <p>
+        You found a faucet you like. Then you opened the cabinet under the sink and saw 2 crusty
+        valves and a nut you cannot reach. Now you want to know what the whole job costs, not just
+        the box.
+      </p>
+      <p>
+        Faucet installation cost in Seattle comes down to 2 things: the faucet you pick and what the
+        plumber finds under the sink. Here are the local numbers, what moves them and what to ask
+        before you say yes.
+      </p>
+
+      <h2>What faucet installation costs in Seattle</h2>
+      <p>
+        Angi's July 2026 data puts{" "}
+        <a
+          href="https://www.angi.com/articles/what-does-it-cost-install-kitchen-faucet/wa/seattle"
+          {...ext}
+        >
+          kitchen faucet installation in Seattle
+        </a>{" "}
+        at $418 on average, with a range of $250 to $586. Its{" "}
+        <a
+          href="https://www.angi.com/articles/what-does-it-cost-install-kitchen-faucet.htm"
+          {...ext}
+        >
+          national average
+        </a>{" "}
+        is $262, so expect to pay more here.
+      </p>
+      <p>
+        Bathroom faucets run a little lower. Angi's February 2026 figures put a{" "}
+        <a
+          href="https://www.angi.com/articles/how-much-does-bathroom-remodel-cost/wa/seattle"
+          {...ext}
+        >
+          bathroom faucet upgrade in Seattle
+        </a>{" "}
+        between $205 and $435 on average. A countertop-mounted faucet usually falls between $50 and
+        $240. A wall-mounted one can pass $910.
+      </p>
+      <p>
+        Treat these as market numbers rather than a quote. Angi does not say how much of its Seattle
+        average is the faucet and how much is labor. All Phase gives you a flat rate price before
+        any work starts.
+      </p>
+      <ArticleFigure
+        src={`${FAUCET_IMG_DIR}/kitchen-bathroom-faucet-cost-seattle.webp`}
+        alt="Side by side prices from Angi: kitchen faucet installation in Seattle ranges from $250 to $586 and averages $418, while bathroom faucets average $205 to $435."
+        width={1456}
+        height={819}
+        caption="Market prices from Angi, not a quote."
+      />
+
+      <h2>What moves the price up or down</h2>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>The faucet itself.</strong>{" "}
+          <a
+            href="https://www.angi.com/articles/what-does-it-cost-install-kitchen-faucet/wa/seattle"
+            {...ext}
+          >
+            Angi's Seattle guide
+          </a>{" "}
+          lists single handle kitchen faucets at $170 to $390, pull-down models at $195 to $560 and
+          touchless ones at $445 to $780.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>The shutoff valves.</strong> These are the 2 small valves under the sink that stop
+          the hot and cold water. If yours are old, stuck or leaking, our{" "}
+          <a href="/services/plumbing/faucet-installation">faucet installation</a> page recommends
+          replacing them in the same visit. It costs less than a second trip.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>The supply lines.</strong> These carry water from the valves up to the faucet.
+          This Old House suggests{" "}
+          <a
+            href="https://www.thisoldhouse.com/kitchens/how-to-install-a-pull-out-kitchen-faucet"
+            {...ext}
+          >
+            checking the lines and valves
+          </a>{" "}
+          while you are under the sink.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Getting the old faucet out.</strong> Some come off easily and some do not. Angi's
+          Seattle data says rusted or hard to reach connections{" "}
+          <a
+            href="https://www.angi.com/articles/what-does-it-cost-install-kitchen-faucet/wa/seattle"
+            {...ext}
+          >
+            take longer and add to the bill
+          </a>
+          .
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Moving the faucet.</strong> A new spot needs new pipe.{" "}
+          <a
+            href="https://www.angi.com/articles/what-does-it-cost-install-kitchen-faucet.htm"
+            {...ext}
+          >
+            Angi's national guide
+          </a>{" "}
+          puts that at $2.50 to $15 per linear foot, plus $150 to $250 for permits.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "300ms" }}>
+          <strong>Power for a touchless model.</strong> It needs an outlet for an adapter or a
+          battery pack. Sort that out before you order.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${FAUCET_IMG_DIR}/faucet-shutoff-valves-supply-lines-diagram.webp`}
+        alt="Labeled diagram of the cabinet under a sink showing the mounting nuts, supply lines and shutoff valves that change the cost of a faucet installation."
+        width={1456}
+        height={819}
+        caption="The parts under the sink that can change the price."
+      />
+
+      <h2>How long the job takes</h2>
+      <p>
+        Most faucet replacements take 45 to 90 minutes. A new install, or a job that needs new
+        shutoff valves, can take 2 hours or more.
+      </p>
+      <p>
+        That gap matters because labor is a big part of the bill. Angi's July 2026 guide puts most{" "}
+        <a href="https://www.angi.com/articles/plumber-cost/wa/seattle" {...ext}>
+          Seattle plumbing work
+        </a>{" "}
+        at $150 to $200 an hour. It also says many plumbers charge a trip fee of $75 to $200. With a
+        flat rate, you know the total before anyone picks up a wrench.
+      </p>
+
+      <h2>Check 5 things before you buy the faucet</h2>
+      <p>A few minutes under the sink can save you a return trip to the store.</p>
+      <ul>
+        <li className="reveal-on-scroll">
+          <strong>Count the holes.</strong> Look from underneath, since the old faucet may be hiding
+          some. A single-hole faucet can{" "}
+          <a
+            href="https://www.homedepot.com/c/ah/how-to-measure-a-bathroom-faucet/9ba683603be9fa5395fab901531349ba"
+            {...ext}
+          >
+            come with a plate
+          </a>{" "}
+          that covers the ones you do not use.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          <strong>Measure the spacing.</strong> On a bathroom sink with 3 holes, measure from the
+          center of one handle hole to the center of the other. A common size is 4 inches.
+          Widespread faucets, which usually come in 3 separate pieces, need 8 to 16 inches.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          <strong>Close both shutoff valves.</strong> Turn them by hand, then open the faucet. The
+          water should stop. If a valve is stuck, do not force it. Tell the plumber when you call.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          <strong>Read the flow rate.</strong> Since 2020, kitchen faucets sold in Washington stores
+          have been held to{" "}
+          <a href="https://www.savingwater.org/indoors/faucets/" {...ext}>
+            1.8 gallons per minute
+          </a>{" "}
+          and bathroom faucets to 1.2. Check the specs if you buy online.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}>
+          <strong>Look for lead-free.</strong> Seattle Public Utilities says brass fixtures can put
+          lead in water and advises{" "}
+          <a
+            href="https://www.seattle.gov/utilities/your-services/water/water-quality/quality-concerns/lead"
+            {...ext}
+          >
+            low-lead or no-lead fixtures
+          </a>
+          . The federal limit dropped from 8 percent to 0.25 percent in January 2014.
+        </li>
+      </ul>
+      <ArticleFigure
+        src={`${FAUCET_IMG_DIR}/faucet-buying-checklist.webp`}
+        alt="Checklist of 5 things to check before buying a faucet: sink holes, hole spacing, shutoff valves, flow rate and a lead-free label."
+        width={1456}
+        height={819}
+        caption="5 checks to do before you buy the faucet."
+      />
+
+      <h2>Can you install it yourself?</h2>
+      <p>
+        Often, yes, if both valves close and the old faucet comes off cleanly. Leaks have more to do
+        with how the new one goes on. Crossed threads, overtightened fittings and loose mounts are
+        the DIY mistakes <a href="/services/plumbing/faucet-installation">our faucet page</a> warns
+        about, along with hidden leaks. Our post on{" "}
+        <a href="/blog/youtube-ai-plumbing-advice-diy-fixes">where DIY fixes go wrong</a> covers
+        when to stop.
+      </p>
+      <p>
+        Look under the sink again over the next few days. Our guide to the{" "}
+        <a href="/blog/signs-hidden-water-leak">signs of a hidden water leak</a> shows what to watch
+        for. If you are weighing up who to call, read about{" "}
+        <a href="/blog/handyman-vs-professional-plumber-seattle">
+          the difference between a handyman and a plumber
+        </a>
+        .
+      </p>
+
+      <h2>What to ask before you accept a quote</h2>
+      <p>
+        Quotes can look far apart just because they cover different things. Ask each plumber the
+        same 4 questions and get the answers in writing.
+      </p>
+      <ul>
+        <li className="reveal-on-scroll">Is the faucet included, or is this labor only?</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}>
+          Are new supply lines and shutoff valves in the price, or are they extra?
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}>
+          Who takes the old faucet away? Disposal is included in our standard{" "}
+          <a href="/services/plumbing/fixture-replacement">fixture replacement</a>.
+        </li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}>
+          What does the warranty cover? All Phase puts its warranty in writing.
+        </li>
+      </ul>
+      <p>
+        If a plumber adds something on the day, ask to see the problem first. Our post on{" "}
+        <a href="/blog/is-your-plumber-upselling-you">judging extra recommendations</a> explains
+        how.
+      </p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Can I buy my own faucet and have a plumber install it?</strong>
+        <br />
+        A: Yes. We install faucets that customers supply. We check that the model fits your sink and
+        supply lines before we start.
+      </p>
+      <p>
+        <strong>Q: Should I repair my old faucet or replace it?</strong>
+        <br />
+        A: Replacement is usually the better choice if the faucet keeps needing repairs, shows
+        cracks or corrosion, or is more than 15 to 20 years old.
+      </p>
+      <p>
+        <strong>Q: Do I need a permit to replace a faucet in Seattle?</strong>
+        <br />
+        A: Usually not, if you are swapping one faucet for another in the same spot. Public Health
+        issues Seattle's plumbing permits. Its{" "}
+        <a href="https://cdn.kingcounty.gov/-/media/93748f03599f4c7a81f4d455ba78e572.ashx" {...ext}>
+          August 2026 list
+        </a>{" "}
+        says no permit is needed to replace a fixture with the same type or to change the shutoff
+        valves outside the wall. You do need one for a new fixture where there was none, for a
+        faucet that connects to pipes inside the wall, or for work on those pipes. In most other
+        King County cities, check with{" "}
+        <a
+          href="https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits"
+          {...ext}
+        >
+          the city's own building department
+        </a>
+        .
+      </p>
+      <p>
+        <strong>Q: What if the new faucet leaks a few days later?</strong>
+        <br />
+        A: Close the shutoff valves and call whoever installed it. If we installed it and it leaks,
+        we come back and fix it.
+      </p>
+
+      <h2>Get a flat price before the work starts</h2>
+      <p>
+        Tell us which faucet you have in mind and what you found under the sink. All Phase Plumbing
+        has served Greater Seattle homes since 1989. We cover Tukwila, Seattle, Renton, Kent,
+        Auburn, Federal Way, Bellevue, Tacoma and the rest of the Greater Seattle area.
+      </p>
+      <p>
+        Call <TrackedPhoneLink /> to book{" "}
+        <a href="/services/plumbing/faucet-installation">faucet installation</a>, or{" "}
+        <a href="/contact">send us the details online</a>. Same day service is available on weekdays
+        when you book before 2pm.
+      </p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }

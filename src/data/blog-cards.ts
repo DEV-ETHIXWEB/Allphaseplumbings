@@ -24,6 +24,19 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "faucet-installation-cost-seattle",
+    title: "Faucet Installation Cost in Seattle: What You Really Pay",
+    excerpt:
+      "Faucet installation cost in Seattle comes down to 2 things: the faucet you pick and what the plumber finds under the sink. Here are the local numbers…",
+    date: "December 29, 2026",
+    comments: "No Comments",
+    img: "/images/blog/faucet-installation-cost-seattle/faucet-installation-cost-seattle-cover.webp",
+    thumb:
+      "/images/blog/faucet-installation-cost-seattle/faucet-installation-cost-seattle-thumb.webp",
+    imgAlt: "A kitchen faucet with a price tag hanging from the spout",
+    services: ["/services/plumbing/faucet-installation", "/services/plumbing/fixture-replacement"],
+  },
+  {
     slug: "kitchen-sink-clog-vs-main-line-clog",
     title: "Kitchen Sink Clog vs Main Line Clog: How to Tell",
     excerpt:
