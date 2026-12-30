@@ -4212,6 +4212,112 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const BATH_IMG_DIR = "/images/blog/bathroom-remodel-plumbing-checklist";
+
+STATIC_ARTICLES.push({
+  slug: "bathroom-remodel-plumbing-checklist",
+  title: "Bathroom Remodel Plumbing Checklist: Run This First",
+  description:
+    "Planning a bathroom remodel? Use this plumbing checklist to settle the fixtures, shutoffs and drain positions before anyone opens a wall. Quick guide.",
+  date: "December 30, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${BATH_IMG_DIR}/bathroom-remodel-plumbing-checklist-cover.webp`,
+  imageAlt:
+    "Shower pipes in an open wall next to a clipboard of ticked boxes over a Seattle skyline, for a bathroom remodel plumbing checklist.",
+  ogImage: `${BATH_IMG_DIR}/bathroom-remodel-plumbing-checklist-og.jpg`,
+  body: (
+    <>
+      <p>The tile is picked and the contractor can start in 2 weeks. Then someone asks where the shower valve goes, and nobody in the house knows.</p>
+      <p>That question is much easier to answer on paper than with the wall open. Run this bathroom remodel plumbing checklist first, and the parts you cannot see later will be settled before demolition day.</p>
+
+      <h2>Why the plumbing gets decided first</h2>
+      <p>Plumbers call the hidden stage the rough-in. Water and drain lines run through the framing and get connected, but no sink, toilet or faucet goes on yet. {" "}<a href="https://www.homedepot.com/c/ab/bathroom-plumbing-rough-in-dimensions/9ba683603be9fa5395fab901b9624727" {...ext}>Home Depot's rough-in guide</a>{" "} has you mark the supply lines and drain for every fixture.</p>
+      <p>So most fixtures go on last, but you choose them first. A wider vanity or a different tub can move a pipe. That is quick to change on a drawing and slow behind finished tile.</p>
+
+      <h2>Bathroom remodel plumbing checklist: 8 things to settle</h2>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Every fixture, by model number.</strong> List the toilet, sink, faucet, tub, shower valve and showerhead. Give your plumber the spec sheet for each one. If a new faucet is on the list, see what {" "}<a href="/blog/faucet-installation-cost-seattle">faucet installation costs in Seattle</a>.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>The toilet rough-in.</strong> This is the distance from the finished wall to the center of the toilet drain. {" "}<a href="https://www.homedepot.com/c/ab/bathroom-plumbing-rough-in-dimensions/9ba683603be9fa5395fab901b9624727" {...ext}>Home Depot</a>{" "} gives 12 inches as standard in newer homes and 10 inches in older ones. If you buy your own toilet, we check that it fits before {" "}<a href="/services/plumbing/toilet-installation">toilet installation</a>{" "} starts.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>Space around the toilet.</strong> <a href="https://apps.leg.wa.gov/WAC/default.aspx?cite=51-56-0400" {...ext}>Washington's plumbing code</a>{" "} asks for at least 15 inches from the center of the toilet to a side wall or other obstruction. In a home, it also needs 21 inches of clear floor in front.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>The size of the shower.</strong> The same code sets a minimum of 900 square inches inside, with room for a 30 inch circle. Some accessible showers are exempt.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}><strong>The shower valve.</strong> It sits inside the wall, so choose it before the tile. A {" "}<a href="https://mybuildingpermit.com/sites/default/files/2021_IC_Residential_Plumbing-Rough-In_checklist_Final.pdf" {...ext}>rough-in checklist based on Washington code</a>{" "} calls for a thermostatic or pressure-balance valve, with water no hotter than 120 degrees Fahrenheit. Pressure-balanced valves hold the temperature steady when the pressure changes. Thermostatic ones let you preset it.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "300ms" }}><strong>The number of showerheads.</strong> Washington caps a showerhead at {" "}<a href="https://apps.leg.wa.gov/WAC/default.aspx?cite=51-56-0400" {...ext}>1.8 gallons per minute</a>. If 1 valve feeds a rain head and a hand shower, that limit covers both together unless only 1 can run at a time.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "360ms" }}><strong>The shutoff valves.</strong> These are the small valves that stop water to a sink or toilet. If yours are sticky, leaking or old, replace them during the remodel. Our {" "}<a href="/services/plumbing/fixture-replacement">fixture replacement</a>{" "} page says that is much cheaper than a separate visit.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "420ms" }}><strong>The weight of the tub.</strong> A soaking tub full of water is heavy, and the floor often needs extra support. We check the framing before {" "}<a href="/services/plumbing/bathtub-installation">bathtub installation</a>.</li>
+      </ul>
+      <ArticleFigure
+        src={`${BATH_IMG_DIR}/bathroom-plumbing-rough-in-clearances.webp`}
+        alt="Bathroom floor plan showing 4 measurements: 12 inch toilet rough-in, 15 inches of side clearance, 21 inches of front clearance and a shower that fits a 30 inch circle."
+        width={1456}
+        height={819}
+        caption="Measure from the finished wall, not the bare studs."
+      />
+
+      <h2>Keep the drains where they are, or move them?</h2>
+      <p>Drains depend on gravity. Public Health, the agency that inspects plumbing in Seattle, says waste pipe must {" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/installations/waste-vent-pipe" {...ext}>drop 1/4 inch for every foot</a>{" "} it runs. Move a toilet 8 feet and the pipe has to fall 2 inches along the way under the floor. If the current layout works, leaving the drains alone keeps the job simpler.</p>
+      <p>Swapping a tub for a shower has its own catch. The trap is the bend under the drain that holds a little water and blocks sewer gas. Public Health lists a {" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/installations/drainage-venting-fixture-unit-values" {...ext}>minimum trap size</a>{" "} of 1.5 inches for a tub and 2 inches for a shower stall.</p>
+      <p><a href="https://apps.leg.wa.gov/WAC/default.aspx?cite=51-56-0400" {...ext}>State code</a>{" "} allows 1.5 inches in some tub-to-shower swaps. That applies when a 2 inch drain is not readily available, the permit office approves it and the shower has 1 showerhead rated at 1.8 gallons per minute. Ask before you order the shower pan.</p>
+      <ArticleFigure
+        src={`${BATH_IMG_DIR}/tub-vs-shower-drain-size.webp`}
+        alt="Side by side drain sizes: a bathtub needs a trap of at least 1.5 inches, while a shower stall needs at least 2 inches."
+        width={1456}
+        height={819}
+        caption="Changing a tub to a shower? Check the drain size first."
+      />
+      <p>On price, Angi's February 2026 Seattle guide puts {" "}<a href="https://www.angi.com/articles/how-much-does-bathroom-remodel-cost/wa/seattle" {...ext}>rough-in plumbing during a full remodel</a>{" "} at $8,470 on average and plumbing upgrades at around $970. It does not say what each figure includes, so treat them as market numbers rather than a quote. All Phase gives you a flat rate price before any work starts.</p>
+
+      <h2>Permits, inspections and asbestos</h2>
+      <p>Swapping a toilet or sink for the same type does not need a plumbing permit in Seattle, as long as nothing changes in the wall or floor. You do need one for a new fixture, a different type of fixture, a tub or shower valve, or any work on pipes inside walls and floors. That is from {" "}<a href="https://cdn.kingcounty.gov/-/media/93748f03599f4c7a81f4d455ba78e572.ashx" {...ext}>Public Health's August 2026 list</a>. Most other King County cities {" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits" {...ext}>issue their own</a>{" "} permits, so ask your city if you live outside Seattle.</p>
+      <p>Under the {" "}<a href="https://www.seattle.gov/documents/Departments/SDCI/Codes/PlumbingCode/2021SeattlePlumbingCode.pdf" {...ext}>Seattle Plumbing Code</a>, work has to stay exposed until the inspector approves it. Public Health says to {" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/inspections" {...ext}>plan for several business days</a>{" "} after you ask for an inspection. Put that gap in the schedule before you book the tile installer.</p>
+      <p>Check for asbestos before demolition too. Washington requires an {" "}<a href="https://www.lni.wa.gov/safety-health/safety-topics/topics/asbestos" {...ext}>inspection of the materials a remodel could disturb</a>. Vinyl floor tile, adhesive and wall texture can all contain asbestos. The survey rule differs if you do the work in your own home, but you must still tell any workers what you know.</p>
+
+      <h2>The order of work, step by step</h2>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Plan and get permits.</strong> Choose the fixtures, take the measurements and sort out the asbestos check.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>Open the walls.</strong> Look over the old pipes while you can see them. If your plumber finds extra work, ask to see the problem first. Our post on {" "}<a href="/blog/is-your-plumber-upselling-you">judging extra recommendations</a>{" "} explains how.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>Rough in the pipes.</strong> New lines go in and get pressure-tested. A new tub usually {" "}<a href="https://www.askthebuilder.com/bathroom-remodeling-sequence/" {...ext}>goes in at this stage</a>{" "} too, before the tile. For a new shower, this part typically takes {" "}<a href="/services/plumbing/shower-installation">1 to 2 days</a>.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>Pass inspection.</strong> If the job needs a permit, the pipes stay in view until they are approved.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}><strong>Finish the room.</strong> Walls, waterproofing and tile come next, then the toilet, sink and faucets. A full shower build usually takes 4 to 10 days, depending on tile and finish work. Test every connection for leaks at the end.</li>
+      </ul>
+      <ArticleFigure
+        src={`${BATH_IMG_DIR}/bathroom-remodel-plumbing-order-of-work.webp`}
+        alt="The 5 steps of a bathroom remodel in order: plan and get permits, open the walls, rough in the pipes, pass inspection, then finish the room."
+        width={1456}
+        height={819}
+        caption="Nothing gets covered until the pipes pass inspection."
+      />
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Should I buy my fixtures before the plumber starts?</strong>
+        <br />
+        A: Yes, or at least choose the exact models. We install fixtures that customers supply, and we confirm the size and fit before we start.
+      </p>
+      <p>
+        <strong>Q: How long will my bathroom be out of use?</strong>
+        <br />
+        A: For a new shower, usually several days while the plumbing goes in and the waterproofing and tile cure. If the layout stays and only the fixtures change, a full bathroom usually takes about half a day. Swapping a tub for the same type typically takes 1 day.
+      </p>
+      <p>
+        <strong>Q: Can I do the plumbing myself?</strong>
+        <br />
+        A: In Seattle you can apply for a {" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits" {...ext}>homeowner's plumbing permit</a>, though Public Health recommends hiring a professional. Our post on {" "}<a href="/blog/handyman-vs-professional-plumber-seattle">the difference between a handyman and a plumber</a>{" "} explains who can do what.
+      </p>
+      <p>
+        <strong>Q: Should I replace old pipes while the walls are open?</strong>
+        <br />
+        A: Not always. Our {" "}<a href="/services/plumbing/pipe-replacement">pipe replacement</a>{" "} page lists rust-colored water, visible corrosion and leaks in several spots as signs. Galvanized pipe that is 50 or more years old is usually worth replacing rather than patching.
+      </p>
+
+      <h2>Get the plumbing settled before demolition day</h2>
+      <p>Tell us which fixtures you have in mind and what you want to move. All Phase Plumbing has served Greater Seattle homes since 1989 and quotes a flat rate before work starts. We cover Tukwila, Seattle, Renton, Kent, Auburn, Federal Way, Bellevue, Tacoma and the rest of the Greater Seattle area.</p>
+      <p>Call <TrackedPhoneLink /> to plan your {" "}<a href="/services/plumbing/fixture-replacement">fixture replacement</a>, {" "}<a href="/services/plumbing/shower-installation">shower installation</a>{" "} or {" "}<a href="/services/plumbing/bathtub-installation">bathtub installation</a>, or {" "}<a href="/contact">request a visit online</a>.</p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }

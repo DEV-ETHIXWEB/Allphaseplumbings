@@ -24,6 +24,23 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "bathroom-remodel-plumbing-checklist",
+    title: "Bathroom Remodel Plumbing Checklist: Run This First",
+    excerpt:
+      "Run this bathroom remodel plumbing checklist first, and the parts you cannot see later will be settled before demolition day…",
+    date: "December 30, 2026",
+    comments: "No Comments",
+    img: "/images/blog/bathroom-remodel-plumbing-checklist/bathroom-remodel-plumbing-checklist-cover.webp",
+    thumb:
+      "/images/blog/bathroom-remodel-plumbing-checklist/bathroom-remodel-plumbing-checklist-thumb.webp",
+    imgAlt: "A shower in an open wall next to a checklist clipboard",
+    services: [
+      "/services/plumbing/shower-installation",
+      "/services/plumbing/bathtub-installation",
+      "/services/plumbing/fixture-replacement",
+    ],
+  },
+  {
     slug: "faucet-installation-cost-seattle",
     title: "Faucet Installation Cost in Seattle: What You Really Pay",
     excerpt:
