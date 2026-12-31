@@ -4318,6 +4318,122 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const GALV_IMG_DIR = "/images/blog/galvanized-pipe-replacement-cost";
+
+STATIC_ARTICLES.push({
+  slug: "galvanized-pipe-replacement-cost",
+  title: "Galvanized Pipe Replacement Cost and What to Expect",
+  description:
+    "Still have old galvanized pipes? Learn how they fail from the inside, what affects replacement cost and what the work looks like in your home. No jargon.",
+  date: "December 31, 2026",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${GALV_IMG_DIR}/galvanized-pipe-replacement-cost-cover.webp`,
+  imageAlt:
+    "Old steel pipe pouring brown water into a glass over a Seattle skyline, for a post on galvanized pipe replacement cost.",
+  ogImage: `${GALV_IMG_DIR}/galvanized-pipe-replacement-cost-og.jpg`,
+  body: (
+    <>
+      <p>You come home from a week away and fill a glass at the kitchen sink. The water runs brown. A few seconds later it is clear. Then someone starts the washing machine and your shower drops to a trickle.</p>
+      <p>In an older house, both can point to steel pipes rusting on the inside. Galvanized pipe replacement cost depends on which pipes have failed, how much pipe you have and how hard it is to reach. Here is what to budget for and expect.</p>
+
+      <h2>How galvanized pipes fail from the inside</h2>
+      <p>Galvanized pipe is steel with a layer of zinc on it. The zinc holds rust back, but it wears away.{" "}<a href="https://www.moen.com/blogs/press-room/everything-you-need-to-know-about-galvanized-plumbing" {...ext}>Moen</a>{" "}says problems start to show up after 30 or 40 years.</p>
+      <p>Rust then builds up inside the pipe and leaves less room for water, so the pressure drops. Leaks usually start at the joints, where the pipe wall is thinner.{" "}<a href="https://inspectapedia.com/plumbing/Galvanized_Iron_Pipes.php" {...ext}>InspectApedia</a>, a building inspection reference site, says this pipe was common until about 1950 and typically lasts 40 to 60 years. Original pipes from that time are well past that age.</p>
+      <ArticleFigure
+        src={`${GALV_IMG_DIR}/galvanized-pipe-rust-inside.webp`}
+        alt="3 galvanized pipes cut open: a new one with a wide opening, one with rust building up inside and one with little room left for water."
+        width={1456}
+        height={819}
+        caption="Rust builds up inside the pipe and leaves less room for water."
+      />
+
+      <h2>Check what your pipes are made of</h2>
+      <p>You need a coin and a fridge magnet. Find bare pipe where the water line enters the house and follow these steps from{" "}<a href="https://dnr.mo.gov/print/document-search/pub3046" {...ext}>Missouri's Department of Natural Resources</a>.</p>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Scratch the pipe.</strong> If the mark looks like a shiny penny, it is probably copper. Silver or gray could be galvanized steel or lead.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>Try the magnet.</strong> If it sticks to a gray pipe, that is probably galvanized steel. If it does not, the pipe is more than likely lead, so call your water utility.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>Look at the joints.</strong> Galvanized pipe has threaded fittings.</li>
+      </ul>
+      <p>Make sure you are testing a water pipe. Gas can run in black iron pipe, and a magnet sticks to that too.</p>
+      <p>In Seattle, you can also look up your address on the city's{" "}<a href="https://experience.arcgis.com/experience/be9abfaac36547c19191f15c6b5f297f" {...ext}>water service line map</a>. It shows what the city's part of the line is made of, when that is on record, but gives no details for the pipe on your own property.</p>
+      <p>Gray plastic pipe is a different problem. Polybutylene was made from 1978 to mid-1995 and is usually stamped PB2110.{" "}<a href="https://www.nachi.org/pb.htm" {...ext}>InterNACHI</a>, a home inspector association, says certain disinfectants can make it flake apart and that it can leak without warning. No rule says you must replace it, but InterNACHI believes it is far cheaper to do it before a leak.</p>
+
+      <h2>What galvanized pipe replacement costs in Seattle</h2>
+      <p>First find out which pipes need to go, since these are 2 separate jobs.</p>
+      <ul>
+        <li className="reveal-on-scroll"><strong>The pipes inside the house.</strong> Replacing them is called a repipe. Angi's May 2026 guide puts{" "}<a href="https://www.angi.com/articles/cost-to-repipe-a-house/wa/seattle" {...ext}>repiping a house in Seattle</a>{" "}at $8,333 on average, with a normal range of $1,667 to $16,665.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>The water line in the yard.</strong> This buried pipe runs from the meter to the house. Angi's October 2026 guide gives a{" "}<a href="https://www.angi.com/articles/what-general-cost-water-main-line-replacement.htm" {...ext}>national average of $1,702</a>, with most homeowners paying $623 to $2,781. Digging a full trench can cost $1,500 to $13,000, before any landscaping repairs. Trenchless work, which needs only small holes at each end, runs $75 to $150 per linear foot.</li>
+      </ul>
+      <p>Neither guide gives a separate price for galvanized pipe, and the Seattle figure is a national average adjusted for local prices. Treat both as market numbers, not a quote. All Phase gives you a flat rate price before any work starts.</p>
+      <ArticleFigure
+        src={`${GALV_IMG_DIR}/galvanized-pipe-replacement-cost-seattle.webp`}
+        alt="Side by side prices from Angi: repiping a Seattle house averages $8,333, while replacing the water line from the meter averages $1,702 nationally."
+        width={1456}
+        height={819}
+        caption="Market prices from Angi, not a quote."
+      />
+
+      <h2>What moves the price up or down</h2>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Labor.</strong> Angi's national guide says it is{" "}<a href="https://www.angi.com/articles/cost-to-repipe-a-house.htm" {...ext}>about 70 percent</a>{" "}of a repipe bill.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>The size of the house.</strong> More fixtures and longer runs need more pipe. So does a second floor.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>Access.</strong> Pipe under concrete costs much more to reach than pipe behind drywall.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>The new pipe.</strong> Angi lists PEX, a flexible plastic pipe, at $1 to $3 per linear foot in Seattle and copper at $3 to $9. We use PEX for most{" "}<a href="/services/plumbing/repiping">repipes</a>, and copper where code or your plans call for it.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}><strong>The walls.</strong> Angi puts drywall repair at $300 to $930. We patch the walls we open. Ask other plumbers whether patching is included.</li>
+      </ul>
+
+      <h2>Repair one section or replace it all?</h2>
+      <p>One leak does not mean the whole house needs new pipe. Our{" "}<a href="/services/plumbing/pipe-replacement">pipe replacement</a>{" "}page says a full repipe usually beats more patches if you have leaks in several spots within a year, rusty water, or galvanized pipe that is 50 or more years old. Before you agree to a big job, read our post on{" "}<a href="/blog/is-your-plumber-upselling-you">judging extra recommendations</a>.</p>
+      <p>If you only replace a section, ask how the old steel will join the new pipe. Steel joined straight to copper can corrode and leak at that spot. Most plumbing codes call for a{" "}<a href="https://inspectapedia.com/plumbing/Galvanized_Iron_Pipes.php" {...ext}>dielectric fitting</a>, which keeps the 2 metals apart. Not sure you have a leak? Start with the{" "}<a href="/blog/signs-hidden-water-leak">signs of a hidden water leak</a>.</p>
+
+      <h2>What to expect when the work starts</h2>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Walkthrough and written price.</strong> We look at the pipes, plan the route and put a flat rate quote in writing.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>Permit and asbestos check.</strong> Seattle requires a plumbing permit to{" "}<a href="https://cdn.kingcounty.gov/-/media/93748f03599f4c7a81f4d455ba78e572.ashx" {...ext}>replace pipes inside walls, ceilings, floors, attics or crawl spaces</a>. We pull the permit. Most other King County cities{" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits" {...ext}>issue their own</a>. Washington also requires a{" "}<a href="https://www.lni.wa.gov/safety-health/safety-topics/topics/asbestos" {...ext}>check for asbestos</a>{" "}in any material the work could disturb. Wall texture and joint compound can both contain it.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>New pipes.</strong> We make targeted openings, not a full tear-out. Most homes take 2 to 5 days. The water is back on each evening whenever possible, and most people stay home.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>Inspection.</strong> In Seattle, the new pipes have to{" "}<a href="https://www.seattle.gov/documents/Departments/SDCI/Codes/PlumbingCode/2021SeattlePlumbingCode.pdf" {...ext}>stay in view until they are approved</a>. Public Health says to{" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/inspections" {...ext}>plan for several business days</a>{" "}after an inspection is requested.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "240ms" }}><strong>Patching.</strong> Once the work is approved, we close and patch the openings.</li>
+      </ul>
+      <ArticleFigure
+        src={`${GALV_IMG_DIR}/house-repipe-steps.webp`}
+        alt="The 5 steps of a house repipe in order: walkthrough and written price, permit and asbestos check, new pipes, inspection, then patching."
+        width={1456}
+        height={819}
+        caption="Nothing gets covered until the new pipes pass inspection."
+      />
+      <p><a href="/services/plumbing/water-lines">Replacing the water line</a>{" "}in the yard is a shorter job. Trenchless work is often done in 1 day, while digging can take 1 to 3 days. The water is usually off for several hours.</p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Is water from galvanized pipes safe to drink?</strong>
+        <br />
+        A: A lab test is the way to find out. Seattle's water sources do not contain lead, but lead can{" "}<a href="https://dnr.mo.gov/print/document-search/pub3046" {...ext}>collect on galvanized pipe</a>{" "}if there is lead pipe or a lead connector upstream. Seattle Public Utilities links to{" "}<a href="https://www.seattle.gov/utilities/your-services/water/water-quality/quality-concerns/lead" {...ext}>certified labs</a>{" "}and says a test costs $25 to $50. If water has sat for over 6 hours, it advises running the tap for 2 minutes.
+      </p>
+      <p>
+        <strong>Q: Will you have to cut into every wall?</strong>
+        <br />
+        A: No. Some openings are unavoidable, but we plan the route to keep them to a minimum.
+      </p>
+      <p>
+        <strong>Q: Does homeowners insurance pay for new pipes?</strong>
+        <br />
+        A: Usually not. Standard policies tend to cover water damage from a sudden leak, but not the cost of replacing the pipes. Some offer an add-on for service lines, so check with your insurer.
+      </p>
+      <p>
+        <strong>Q: Who pays for the pipe between the meter and my house?</strong>
+        <br />
+        A: Usually you do. Seattle Public Utilities{" "}<a href="https://experience.arcgis.com/experience/be9abfaac36547c19191f15c6b5f297f" {...ext}>looks after the line</a>{" "}from the water main to a few feet past the meter. The rest is on private property.
+      </p>
+
+      <h2>Find out what your pipes really need</h2>
+      <p>Tell us how old the house is and what you have noticed: brown water, weak pressure or a leak that keeps coming back. All Phase Plumbing has served Greater Seattle homes since 1989. We cover Tukwila, Seattle, Renton, Kent, Auburn, Federal Way, Bellevue, Tacoma and the rest of the Greater Seattle area.</p>
+      <p>Call <TrackedPhoneLink /> to book a{" "}<a href="/services/plumbing/repiping">repipe estimate</a>, a{" "}<a href="/services/plumbing/water-lines">water line replacement</a>{" "}or a{" "}<a href="/services/plumbing/pipe-repair">pipe repair</a>, or{" "}<a href="/contact">request a visit online</a>.</p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }

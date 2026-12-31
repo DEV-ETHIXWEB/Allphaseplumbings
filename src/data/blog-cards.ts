@@ -24,6 +24,23 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "galvanized-pipe-replacement-cost",
+    title: "Galvanized Pipe Replacement Cost and What to Expect",
+    excerpt:
+      "Galvanized pipe replacement cost depends on which pipes have failed, how much pipe you have and how hard it is to reach. Here is what to budget for…",
+    date: "December 31, 2026",
+    comments: "No Comments",
+    img: "/images/blog/galvanized-pipe-replacement-cost/galvanized-pipe-replacement-cost-cover.webp",
+    thumb:
+      "/images/blog/galvanized-pipe-replacement-cost/galvanized-pipe-replacement-cost-thumb.webp",
+    imgAlt: "An old steel pipe pouring brown water into a glass",
+    services: [
+      "/services/plumbing/repiping",
+      "/services/plumbing/pipe-replacement",
+      "/services/plumbing/water-lines",
+    ],
+  },
+  {
     slug: "bathroom-remodel-plumbing-checklist",
     title: "Bathroom Remodel Plumbing Checklist: Run This First",
     excerpt:
