@@ -24,6 +24,23 @@ export type BlogCard = {
 
 export const BLOG_CARDS: BlogCard[] = [
   {
+    slug: "outdoor-faucet-wont-stop-dripping",
+    title: "Why Your Outdoor Faucet Won't Stop Dripping",
+    excerpt:
+      "When an outdoor faucet won't stop dripping, a worn washer is the most likely cause. But if it froze this winter, the pipe inside the wall may have split too…",
+    date: "January 1, 2027",
+    comments: "No Comments",
+    img: "/images/blog/outdoor-faucet-wont-stop-dripping/outdoor-faucet-wont-stop-dripping-cover.webp",
+    thumb:
+      "/images/blog/outdoor-faucet-wont-stop-dripping/outdoor-faucet-wont-stop-dripping-thumb.webp",
+    imgAlt: "An outdoor faucet dripping into a puddle",
+    services: [
+      "/services/plumbing/outdoor-faucet-repair",
+      "/services/plumbing/burst-pipe-repair",
+      "/services/plumbing/emergency-plumber",
+    ],
+  },
+  {
     slug: "galvanized-pipe-replacement-cost",
     title: "Galvanized Pipe Replacement Cost and What to Expect",
     excerpt:
