@@ -4434,6 +4434,114 @@ STATIC_ARTICLES.push({
   ),
 });
 
+const OUTDOOR_FAUCET_IMG_DIR = "/images/blog/outdoor-faucet-wont-stop-dripping";
+
+STATIC_ARTICLES.push({
+  slug: "outdoor-faucet-wont-stop-dripping",
+  title: "Why Your Outdoor Faucet Won't Stop Dripping",
+  description:
+    "Outdoor faucet won't stop dripping even when it is off? Find out what freezing does inside the wall and when a simple repair is all it needs. Quick guide.",
+  date: "January 1, 2027",
+  category: "Homeowner Tips",
+  comments: "No Comments",
+  heroGradient: "linear-gradient(135deg, #1E3A6E 0%, #2d5fa8 100%)",
+  image: `${OUTDOOR_FAUCET_IMG_DIR}/outdoor-faucet-wont-stop-dripping-cover.webp`,
+  imageAlt:
+    "Outdoor faucet on a house wall dripping into a puddle over a Seattle skyline, for a post on why an outdoor faucet won't stop dripping.",
+  ogImage: `${OUTDOOR_FAUCET_IMG_DIR}/outdoor-faucet-wont-stop-dripping-og.jpg`,
+  body: (
+    <>
+      <p>You turn the handle until it stops and go back inside. An hour later, water is still ticking onto the patio.</p>
+      <p>When an outdoor faucet won't stop dripping, a worn washer is the most likely cause, and that is a simple repair. But if the faucet froze this winter, the pipe inside the wall may have split too. Here is how to tell which one you have.</p>
+
+      <h2>Why an outdoor faucet won't stop dripping</h2>
+      <p>Inside the faucet, a small rubber washer presses against a metal seat to stop the water. When the washer wears out, water slips past it and drips from the spout. The EPA says worn washers and gaskets{" "}<a href="https://www.epa.gov/watersense/fix-leak-week" {...ext}>frequently cause faucet leaks</a>.</p>
+      <p>Where that washer sits depends on which type you have.{" "}<a href="https://www.thisoldhouse.com/yards/how-to-install-a-frost-proof-hose-spigot" {...ext}>This Old House</a>{" "}explains the difference:</p>
+      <ul>
+        <li className="reveal-on-scroll"><strong>A standard faucet,</strong> often called a hose bib or spigot, connects to its pipe outside the heated part of the house. The water in it can freeze.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>A frost-free faucet,</strong> also called frost-proof, has a long tube, 4 to 24 inches, that runs back through the wall. The water stops inside, where it is warm.</li>
+      </ul>
+      <p>When you close a frost-free faucet, the water left in the tube drains out of the spout. So a short drip is normal. PRIER, a company that makes them, says its faucet{" "}<a href="https://www.prier.com/products/c-144/" {...ext}>may drip for up to 60 seconds</a>{" "}after you turn it off. If it keeps going, you most likely need a new washer.</p>
+      <ArticleFigure
+        src={`${OUTDOOR_FAUCET_IMG_DIR}/standard-vs-frost-free-faucet-shutoff.webp`}
+        alt="Side by side cutaways: a standard outdoor faucet stops the water outside the wall, while a frost-free faucet stops it inside the heated house."
+        width={1456}
+        height={819}
+        caption="A frost-free faucet only works if the long tube can drain."
+      />
+
+      <h2>What a freeze does inside the wall</h2>
+      <p>Frost-free does not mean it can never freeze. The tube has to drain. If a hose is left on, water stays trapped in the tube, freezes and expands, and can split the copper. PRIER says a faucet fitted{" "}<a href="https://www.prier.com/products/c-144/" {...ext}>without the right slope</a>{" "}can fail the same way.</p>
+      <p>That split is past the point where the water shuts off. Water only escapes when someone turns the faucet on, so freeze damage often shows up late. Woodford, another manufacturer, warns that it can take{" "}<a href="https://www.woodfordmfg.com/woodford/Troubleshooting/14%20Troubleshooting.pdf" {...ext}>a considerable amount of time</a>{" "}before anyone finds it.</p>
+      <p>A standard faucet is different. The pipe behind it always holds water under pressure. If that pipe splits, it can start leaking as soon as the ice melts, even with the faucet off. This Old House warns that{" "}<a href="https://www.thisoldhouse.com/yards/how-to-install-a-frost-proof-hose-spigot" {...ext}>the day it thaws</a>{" "}is the real danger.</p>
+      <p>Our{" "}<a href="/services/plumbing/outdoor-faucet-repair">outdoor faucet repair</a>{" "}page says the damage sometimes stays hidden until spring. If you think that has happened, check the{" "}<a href="/blog/signs-hidden-water-leak">signs of a hidden water leak</a>.</p>
+
+      <h2>Check it yourself in 4 steps</h2>
+      <p>If the wall or ceiling near the faucet is already damp, skip this part. Close your main shutoff valve and call a plumber.</p>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Take the hose off.</strong> Remove any splitter, timer or quick connector too. They can trap water in the same way.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>Turn the faucet off and wait 60 seconds.</strong> Close it until it is snug, but do not force it. If the drip stops, a frost-free faucet was probably just draining.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>See where the water comes out.</strong> It could be the spout, the handle or the spot where the hose screws on.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>Run it with someone watching inside.</strong> They should watch the other side of that wall, or the basement or crawl space. Turn the faucet on for a few seconds. If any water shows up indoors, turn it off. If the water keeps coming, close the main shutoff valve.</li>
+      </ul>
+      <ArticleFigure
+        src={`${OUTDOOR_FAUCET_IMG_DIR}/outdoor-faucet-leak-locations.webp`}
+        alt="Labeled cutaway of a frost-free outdoor faucet showing 4 places it can leak: the spout, the handle, the hose connection and a split tube inside the house."
+        width={1456}
+        height={819}
+        caption="Number 4 is the one that cannot wait."
+      />
+
+      <h2>Repair it or replace it?</h2>
+      <ul>
+        <li className="reveal-on-scroll"><strong>Dripping from the spout.</strong> A new washer usually fixes it. If it still drips after that, Woodford says the{" "}<a href="https://www.woodfordmfg.com/woodford/Troubleshooting/14%20Troubleshooting.pdf" {...ext}>seat may be damaged</a>{" "}and the faucet will need to be replaced.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "60ms" }}><strong>Leaking around the handle.</strong> Tighten the packing nut behind the handle a little at a time. If the leak comes back, the packing under it needs replacing. Check your model first, because some PRIER faucets have a{" "}<a href="https://www.prier.com/products/400-series/" {...ext}>nut that tightens the opposite way</a>.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "120ms" }}><strong>Leaking where the hose screws on.</strong> The EPA says to{" "}<a href="https://www.epa.gov/watersense/fix-leak-week" {...ext}>replace the hose washer</a>, a small nylon or rubber ring, and make sure the connection is tight.</li>
+        <li className="reveal-on-scroll" style={{ transitionDelay: "180ms" }}><strong>Water inside the house.</strong> Do not use the faucet. PRIER calls it{" "}<a href="https://www.prier.com/products/c-144/" {...ext}>most likely beyond repair</a>{" "}and says to have a plumber do the work.</li>
+      </ul>
+      <p>A washer can be a do-it-yourself job. The Saving Water Partnership, a group of 19 local water utilities, has{" "}<a href="https://www.savingwater.org/indoors/faucets/outdoor-faucet/" {...ext}>steps for outdoor faucets</a>. Shut off the water first. It says frost-free faucets are harder to fix. Our post on{" "}<a href="/blog/youtube-ai-plumbing-advice-diy-fixes">where DIY fixes go wrong</a>{" "}covers when to stop.</p>
+      <p>We finish most outdoor faucet repairs in under 1 hour. A frost-proof replacement that needs access to the pipe behind the wall can take 2 to 3 hours.</p>
+
+      <h2>What a new outdoor faucet costs in Seattle</h2>
+      <p>Angi's May 2026 guide puts{" "}<a href="https://www.angi.com/articles/how-much-does-it-cost-install-outdoor-water-faucet/wa/seattle" {...ext}>replacing an outdoor faucet in Seattle</a>{" "}at $278 on average, with most homeowners paying $133 to $556. It lists a standard one at $130 to $275 and a frost-free one at $200 to $385. Corroded fittings, a shutoff valve that is hard to reach and pipe work inside the wall all add labor time.</p>
+      <p>These are national averages adjusted for local prices, with no figure for a repair. Treat them as market numbers, not a quote. All Phase gives you a flat rate price before any work starts. Pricing an indoor faucet instead? See{" "}<a href="/blog/faucet-installation-cost-seattle">faucet installation cost in Seattle</a>.</p>
+      <ArticleFigure
+        src={`${OUTDOOR_FAUCET_IMG_DIR}/outdoor-faucet-replacement-cost-seattle.webp`}
+        alt="Price ranges from Angi for replacing an outdoor faucet in Seattle: $133 to $556 for most homeowners, $130 to $275 for standard and $200 to $385 for frost-free."
+        width={1456}
+        height={819}
+        caption="Market prices from Angi, not a quote."
+      />
+      <p>Waiting has a cost too. At 1 drip per second, a faucet can{" "}<a href="https://www.epa.gov/watersense/fix-leak-week" {...ext}>waste more than 3,000 gallons a year</a>.</p>
+
+      <h2>Keep it from happening next winter</h2>
+      <p>If a hose is still on your faucet today, take it off now, even if the faucet is frost-free. The City of Seattle's winter checklist says to{" "}<a href="https://atyourservice.seattle.gov/2024/01/09/you-and-your-utilities-preparing-for-winter-in-seattle/" {...ext}>drain and remove hoses and cover outdoor faucets</a>. Our guide on how to{" "}<a href="/blog/winterize-plumbing-seattle">winterize plumbing in Seattle</a>{" "}has the rest of the list.</p>
+      <p>If you have a standard faucet, we strongly recommend a frost-proof one for Seattle's climate. We can also shut off and drain the outdoor line each fall, or add a shutoff valve so you can do it yourself.</p>
+
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <p>
+        <strong>Q: Is a dripping outdoor faucet an emergency?</strong>
+        <br />
+        A: Usually not, if the water only drips outside. Water inside the wall is different. Close your main shutoff valve and call our{" "}<a href="/services/plumbing/emergency-plumber">24/7 emergency line</a>. If you cannot reach the valve, Seattle Public Utilities customers can call{" "}<a href="https://atyourservice.seattle.gov/2024/01/09/you-and-your-utilities-preparing-for-winter-in-seattle/" {...ext}>(206) 386-1800</a>{" "}at any hour. A crew will shut the water off at the meter for a service charge.
+      </p>
+      <p>
+        <strong>Q: Why does my ceiling drip when I use the outdoor faucet?</strong>
+        <br />
+        A: The likely cause is a cracked pipe behind the wall, often from a past freeze. Stop using the faucet. We open the wall in a targeted spot, repair the pipe and patch as needed.
+      </p>
+      <p>
+        <strong>Q: Do I need a permit to replace an outdoor faucet in Seattle?</strong>
+        <br />
+        A: Usually not, if the new faucet is the same type and nothing inside the wall changes. You do need one for a different type of fixture, or to change or repair pipes inside walls or crawl spaces. That is from Public Health's{" "}<a href="https://cdn.kingcounty.gov/-/media/93748f03599f4c7a81f4d455ba78e572.ashx" {...ext}>August 2026 list</a>{" "}for Seattle. Ask before you upgrade to a frost-proof faucet. Most other King County cities{" "}<a href="https://cdn.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits" {...ext}>issue their own permits</a>.
+      </p>
+
+      <h2>Find out which leak you have</h2>
+      <p>Tell us where the water shows up and whether the faucet has been through a freeze. All Phase Plumbing has served Greater Seattle homes since 1989. We cover Tukwila, Seattle, Renton, Kent, Auburn, Federal Way, Bellevue, Tacoma and the rest of the Greater Seattle area.</p>
+      <p>Call <TrackedPhoneLink /> to book{" "}<a href="/services/plumbing/outdoor-faucet-repair">outdoor faucet repair</a>{" "}or{" "}<a href="/services/plumbing/burst-pipe-repair">burst pipe repair</a>, or{" "}<a href="/contact">send us the details online</a>. Same day service is available on weekdays when you book before 2pm.</p>
+    </>
+  ),
+});
+
 export function getStaticArticle(slug: string): StaticArticle | undefined {
   return STATIC_ARTICLES.find((a) => a.slug === slug);
 }
