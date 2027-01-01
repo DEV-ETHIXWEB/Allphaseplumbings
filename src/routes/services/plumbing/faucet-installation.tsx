@@ -130,6 +130,24 @@ const CONTENT: ServicePageContent = {
       ],
     },
     {
+      heading: "Dripping or Leaking Faucet Repair",
+      paragraphs: [
+        "A dripping faucet does not always need to be replaced. Drips usually come from a worn cartridge or washer, and the EPA lists worn washers and gaskets as a frequent cause of faucet leaks. Replacing the worn part is often all it takes.",
+        "We repair or replace faucets of every major brand, including:",
+      ],
+      list: [
+        "Faucets that drip from the spout when turned off",
+        "Leaks around the handle or base",
+        "Handles that are loose or hard to turn",
+        "Leaking supply lines or shutoff valves under the sink",
+      ],
+    },
+    {
+      paragraphs: [
+        "If the faucet is worn beyond repair, we explain your options and give you a flat-rate price for a new one before any work begins. For outdoor spigots, see our [outdoor faucet repair](/services/plumbing/outdoor-faucet-repair) service.",
+      ],
+    },
+    {
       heading: "When to Schedule Faucet Installation",
       paragraphs: ["You should schedule faucet installation if:"],
       list: [

@@ -49,6 +49,25 @@ const CONTENT: ServicePageContent = {
       ],
     },
     {
+      heading: "What Affects Water Heater Replacement Cost?",
+      paragraphs: [
+        "The price of a new water heater depends on the whole job, not just the unit. These are the things that change the quote most:",
+      ],
+      list: [
+        "Unit size: the tank or tankless unit your household needs",
+        "Tank or tankless: tankless costs more to install but lasts longer",
+        "Gas or electric: the fuel type changes the unit and the hookup",
+        "Venting: a vent run that has to change or no longer meets code",
+        "Gas line or electrical upgrades, which some tankless installs need",
+        "Location: a heater in a cramped closet or crawl space takes longer to reach",
+      ],
+    },
+    {
+      paragraphs: [
+        "We look at your current setup and give you a flat-rate price before any work begins. For typical price ranges, read [How Much Does Water Heater Replacement Cost in Seattle?](/blog/water-heater-replacement-cost-seattle)",
+      ],
+    },
+    {
       heading: "24/7 Emergency Water Heater Service",
       paragraphs: [
         "Leaking tank? No hot water in the middle of winter? Our emergency team is on call around the clock to diagnose and resolve water heater failures before they damage your home.",

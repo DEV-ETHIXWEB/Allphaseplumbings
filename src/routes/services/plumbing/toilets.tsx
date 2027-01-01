@@ -41,6 +41,13 @@ const CONTENT: ServicePageContent = {
       ],
     },
     {
+      heading: "Clogged Toilet Repair",
+      paragraphs: [
+        "Most toilet clogs come from wipes, paper towels or too much toilet paper. If the same toilet keeps clogging, or other drains gurgle or back up too, the blockage may be deeper in the drain or sewer line.",
+        "We clear the blockage, inspect the drain line and find the cause of repeat clogs. See our [clogged drain repair](/services/plumbing/clogged-drain-repair) service for more.",
+      ],
+    },
+    {
       heading: "Seattle Toilet Replacement",
       paragraphs: [
         "If your toilet is outdated, inefficient, or beyond repair, our Seattle Toilet Replacement service can help. We provide a wide selection of modern, water-saving toilets that enhance comfort and reduce utility costs.",
