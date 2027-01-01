@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { servicePageSchema } from "@/lib/seo";
 import { blogCardsForService, type BlogCard } from "@/data/blog-cards";
 import { Link, useLocation } from "@tanstack/react-router";
@@ -42,6 +42,31 @@ const INTRO_STAT_CARDS = [
   { icon: Tag, title: "Upfront Pricing", sub: "Flat-rate quotes, no surprises" },
   { icon: ShieldCheck, title: "Written Warranty", sub: "On every install & repair" },
 ] as const;
+
+/* Block text may carry internal links written as [label](/path). Everything
+   else goes through TrackedPhoneText exactly as before. */
+const INLINE_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+function BlockText({ text }: { text: string }) {
+  if (!text.includes("](/")) return <TrackedPhoneText text={text} />;
+  const parts: ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(INLINE_LINK)) {
+    const i = m.index ?? 0;
+    if (i > last) parts.push(<TrackedPhoneText key={`t${i}`} text={text.slice(last, i)} />);
+    parts.push(
+      <a
+        key={`l${i}`}
+        href={m[2]}
+        className="font-semibold text-[#1E3A6E] underline underline-offset-2 hover:text-[#2d5fa8]"
+      >
+        {m[1]}
+      </a>,
+    );
+    last = i + m[0].length;
+  }
+  if (last < text.length) parts.push(<TrackedPhoneText key="tend" text={text.slice(last)} />);
+  return <>{parts}</>;
+}
 
 export type ServiceFAQ = { q: string; a: string };
 
@@ -450,14 +475,14 @@ export function ServicePageTemplate({ content }: { content: ServicePageContent }
                   )}
                   {block.paragraphs?.map((p, pIdx) => (
                     <p key={pIdx} className="text-[16px] text-gray-700 leading-relaxed mb-4">
-                      <TrackedPhoneText text={p} />
+                      <BlockText text={p} />
                     </p>
                   ))}
                   {block.list && (
                     <ul className="list-disc list-inside text-[16px] text-gray-700 space-y-1.5 my-4 marker:text-[#1E3A6E] pl-2">
                       {block.list.map((item) => (
                         <li key={item}>
-                          <TrackedPhoneText text={item} />
+                          <BlockText text={item} />
                         </li>
                       ))}
                     </ul>

@@ -44,6 +44,13 @@ const CONTENT: ServicePageContent = {
       ],
     },
     {
+      heading: "Shower Cartridge and Shower Faucet Replacement",
+      paragraphs: [
+        "A shower that drips after you turn it off often has a worn cartridge, the part inside the valve that controls the water. Moen, for example, says a shower valve that worked and then started leaking needs a new cartridge. The right cartridge depends on the brand and valve type, so we match the part to your valve.",
+        "If you want a new look, we can also replace the shower handle and trim. If the valve itself is failing, we replace it as described above.",
+      ],
+    },
+    {
       heading: "Schedule Shower Installation",
       paragraphs: [
         "Planning a new shower or bathroom remodel? Call (206) 309-1088 and we'll walk through the plumbing scope, recommend the right valves and fixtures, and quote the work upfront.",
